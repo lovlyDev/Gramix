@@ -7,6 +7,7 @@
  * See LICENSE for details.
  */
 
+#include "../experiments/swarf/display_threads.hpp"
 #include "gramix/compute.hpp"
 
 #include <vulkan/vulkan.h>
@@ -361,7 +362,7 @@ std::vector<DeviceInfo> DeviceManager::discover() {
     std::vector<DeviceInfo> devices;
     devices.push_back({
         "cpu:host",
-        "CPU (" + std::to_string(std::max(1u, std::thread::hardware_concurrency())) + " threads)",
+        "CPU (" + std::to_string(display_threads(std::thread::hardware_concurrency())) + " threads)",
         "Host",
         "",
         0,
