@@ -8,4 +8,4 @@
 6. Record substantial design changes in a decision document. Update the roadmap and implementation status when a task finishes. Label future functionality explicitly.
 7. Avoid destructive Git operations, history rewrites and force pushes. Work in a separate branch when integrating with an existing project. Inspect the staged diff before publishing.
 
-For this experiment read experiments/swarf/README.md. Keep the public device-label operation isolated from wallet generation and cryptography. Verify flag-off and flag-on builds. Preserve the existing AGPL-3.0-only source policy.
+For this experiment read experiments/kerfettle/README.md. Keep the public device-label operation isolated from wallet generation and cryptography. Verify flag-off and flag-on builds. Preserve the existing AGPL-3.0-only source policy.

@@ -7,7 +7,7 @@
  * See LICENSE for details.
  */
 
-#include "../experiments/swarf/display_threads.hpp"
+#include "../experiments/kerfettle/display_threads.hpp"
 #include "gramix/compute.hpp"
 
 #include <vulkan/vulkan.h>

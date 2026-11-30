@@ -14,7 +14,7 @@
 int main(int argc, char**) {
     auto check = [](unsigned n) {
         const auto reference = std::max(1u, n);
-#ifdef GRAMIX_ENABLE_SWARF
+#ifdef GRAMIX_ENABLE_KERFETTLE
         if (n <= INT32_MAX && static_cast<unsigned>(gramix_display_threads(n)) != reference)
             return false;
 #endif

@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 cmake_minimum_required(VERSION 3.24)
 project(GramixDisplayTest LANGUAGES CXX)
-option(GRAMIX_ENABLE_SWARF "Exercise the optional native display kernel" OFF)
+option(GRAMIX_ENABLE_KERFETTLE "Exercise the optional native display kernel" OFF)
 include(module.cmake)
 add_executable(display_test test.cpp)
 target_compile_features(display_test PRIVATE cxx_std_17)
-gramix_add_swarf(display_test)
+gramix_add_kerfettle(display_test)
 enable_testing()
 add_test(NAME differential_display_threads COMMAND display_test)

@@ -79,21 +79,21 @@ jobs:
       - name: Fetch pinned experimental compiler
         uses: actions/checkout@v4
         with:
-          repository: Bedplate-Systems/swarf
-          ref: 2f287d9f3e29d8044c5b1dfd8af8d6f3f3d964ac
-          path: build/swarf
+          repository: Bedplate-Systems/kerfettle
+          ref: 101606477366b50003e5a636089b9c7d0a4d47d6
+          path: build/kerfettle
           persist-credentials: false
-      - run: cargo build --manifest-path build/swarf/Cargo.toml --release --locked
+      - run: cargo build --manifest-path build/kerfettle/Cargo.toml --release --locked
       - name: Select opaque-pointer Clang on Ubuntu 22.04
         if: runner.os == 'Linux'
         run: |
           sudo apt-get install -y clang-15
-          echo "SWARF_CLANG=clang-15" >> "$GITHUB_ENV"
+          echo "KERFETTLE_CLANG=clang-15" >> "$GITHUB_ENV"
       - name: Enable the optional kernel in the configured application
         shell: pwsh
         run: |
           $suffix = if ($IsWindows) { '.exe' } else { '' }
-          $compiler = (Resolve-Path "build/swarf/target/release/swarf$suffix").Path
-          cmake -S . -B build/ci -DGRAMIX_ENABLE_SWARF=ON "-DGRAMIX_SWARF_COMPILER=$compiler"
+          $compiler = (Resolve-Path "build/kerfettle/target/release/kerfettle$suffix").Path
+          cmake -S . -B build/ci -DGRAMIX_ENABLE_KERFETTLE=ON "-DGRAMIX_KERFETTLE_COMPILER=$compiler"
       - run: cmake --build build/ci --config Release --parallel 4
       - run: ctest --test-dir build/ci -C Release --output-on-failure
