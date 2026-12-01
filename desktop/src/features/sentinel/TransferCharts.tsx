@@ -79,11 +79,11 @@ export default function TransferCharts({rows,anchor,label,colors,chart,pair,rang
         onPointerMove={e=>setHover(indexAt(e))} onPointerLeave={()=>{if(begin<0)setHover(-1);}} onPointerCancel={()=>setBegin(-1)}
         onPointerUp={e=>{if(begin<0)return;const i=indexAt(e);range(lo+Math.min(i,begin)*span,Math.min(hi,lo+(Math.max(i,begin)+1)*span));setBegin(-1);}}>
         <rect width="100%" height="100%" fill={bg}/>
-        {[32,99,166].map((y,i)=><g key={y}><path d={`M46 ${y}H976`} stroke={line} opacity={i===1?.6:.22}/><text x="37" y={y+4} textAnchor="end" fill={line} fontSize="12">{i===1?0:max}</text></g>)}
+        {[32,99,166].map((y,i)=><g key={y}><path d={`M46 ${y}H976`} stroke={line} opacity={i===1 ? 0.6 : .22}/><text x="37" y={y+4} textAnchor="end" fill={line} fontSize="12">{i===1?0:max}</text></g>)}
         {data.map(([a,b],i)=>{const t=lo+i*span,x=46+i*dx,w=Math.min(28,dx*.76),mid=x+(dx-w)/2;
           return <g key={t} role="button" tabIndex={0} aria-label={instant(t)+" · ↓ "+a+" · ↑ "+b} style={{outline:"none"}}
             onFocus={()=>setHover(i)} onBlur={()=>setHover(-1)} onKeyDown={e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();range(t,Math.min(hi,t+span));}}}>
-            <rect x={x} y="18" width={dx} height="163" fill={accent} opacity={chosen(i)?.12:i===index?.07:0}/>
+            <rect x={x} y="18" width={dx} height="163" fill={accent} opacity={chosen(i) ? 0.12 : i===index ? 0.07 : 0}/>
             {i===index && <path d={`M${x+dx/2} 16v164`} stroke={accent} strokeDasharray="3 4"/>}
             <rect x={mid} y={99-67*a/max} width={w} height={67*a/max} rx="2" fill={accent}/>
             <rect x={mid} y="100" width={w} height={67*b/max} rx="2" fill={ink} opacity=".72"/></g>})}
@@ -124,7 +124,7 @@ export default function TransferCharts({rows,anchor,label,colors,chart,pair,rang
           <title>{label(raw)} · {quantity(value,decimals)} {unit}</title>
           <path d={curve} stroke="transparent" strokeWidth="12" fill="none"/>
           <path d={curve} stroke={hot?accent:j?line:accent} strokeLinecap="round" opacity={hot?1:.6} strokeWidth={Math.max(1,Number(value*1400n/(max||1n))/100)} fill="none"/>
-          <rect x={j?724:8} y={y-18} width="268" height="38" rx="7" fill={accent} opacity={hot?.13:0}/>
+          <rect x={j?724:8} y={y-18} width="268" height="38" rx="7" fill={accent} opacity={hot ? 0.13 : 0}/>
 
           <g textAnchor={j?"start":"end"}><text x={j?736:264} y={y-2} fill={ink} fontSize="13">{label(raw)}</text>
           <text x={j?736:264} y={y+13} fill={line} fontSize="11">{quantity(value,decimals)} {unit}</text></g></g>}))}

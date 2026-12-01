@@ -28,7 +28,7 @@
     "@tauri-apps/plugin-notification": "^2.8.1",
     "@tauri-apps/plugin-process": "^2.4.0",
     "@tauri-apps/plugin-shell": "^2.3.6",
-    "@tauri-apps/plugin-updater": "^2.13.0",
+    "@tauri-apps/plugin-updater": "~2.14.0",
     "@ton/core": "0.63.1",
     "@ton/crypto": "3.3.0",
     "@ton/sandbox": "0.45.0",

@@ -144,7 +144,7 @@
 | npm | `@tauri-apps/plugin-notification` | `2.8.1` | `MIT OR Apache-2.0` | [npm](https://www.npmjs.com/package/%40tauri-apps%2Fplugin-notification/v/2.8.1) |
 | npm | `@tauri-apps/plugin-process` | `2.4.0` | `MIT OR Apache-2.0` | [npm](https://www.npmjs.com/package/%40tauri-apps%2Fplugin-process/v/2.4.0) |
 | npm | `@tauri-apps/plugin-shell` | `2.3.6` | `MIT OR Apache-2.0` | [npm](https://www.npmjs.com/package/%40tauri-apps%2Fplugin-shell/v/2.3.6) |
-| npm | `@tauri-apps/plugin-updater` | `2.13.0` | `MIT OR Apache-2.0` | [npm](https://www.npmjs.com/package/%40tauri-apps%2Fplugin-updater/v/2.13.0) |
+| npm | `@tauri-apps/plugin-updater` | `2.14.1` | `MIT OR Apache-2.0` | [npm](https://www.npmjs.com/package/%40tauri-apps%2Fplugin-updater/v/2.14.1) |
 | npm | `@ton-community/func-js` | `0.11.0` | `MIT` | [npm](https://www.npmjs.com/package/%40ton-community%2Ffunc-js/v/0.11.0) |
 | npm | `@ton-community/func-js-bin` | `0.4.6-wasmfix.debugger.1` | `MIT` | [npm](https://www.npmjs.com/package/%40ton-community%2Ffunc-js-bin/v/0.4.6-wasmfix.debugger.1) |
 | npm | `@ton/core` | `0.63.1` | `MIT` | [npm](https://www.npmjs.com/package/%40ton%2Fcore/v/0.63.1) |

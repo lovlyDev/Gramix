@@ -90,3 +90,17 @@ pub async fn compile_tolk(app: tauri::AppHandle, source: String) -> Result<Value
     tauri::async_runtime::spawn_blocking(move || compile_fixed(node, path, source))
         .await.map_err(|_| "Не удалось запустить Tolk-компилятор".to_string())?
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn reads_compiler_output_from_private_file() {
+        let desktop = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("..");
+        let node = if cfg!(windows) { desktop.join("runtime/bin/node.exe") } else { PathBuf::from("node") };
+        let result = compile_fixed(node, desktop.join("runtime/bundle/tolk-build.cjs"),
+            "fun onInternalMessage(_: InMessage) {}".into()).expect("compiler output");
+        assert_eq!(result["status"], "ok");
+    }
+}
