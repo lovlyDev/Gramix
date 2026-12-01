@@ -8,16 +8,16 @@ A registry license declaration does not replace inspection of the actual package
 
 ## Direct C++ vcpkg dependencies
 
-vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below come from local `vcpkg_installed/vcpkg/status`; the manifest alone does not pin them for every future build.
+vcpkg baseline: `ed403b337098c6dab8fbdf4dfdba9ec89612eb27`. The versions below are the direct ports resolved by that baseline.
 
-| Package | Local version | Port license declaration | Source |
+| Package | Baseline version | Port license declaration | Source |
 | --- | --- | --- | --- |
-| `cli11` | `2.7.2` | `BSD-3-Clause` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/cli11) |
-| `gtest` | `1.18.0` | `BSD-3-Clause` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/gtest) |
-| `openssl` | `3.6.4#1` | `Apache-2.0` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/openssl) |
-| `tomlplusplus` | `3.4.0#1` | `MIT` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/tomlplusplus) |
-| `volk` | `1.4.357.0` | `MIT` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/volk) |
-| `vulkan-headers` | `1.4.357.0` | `Apache-2.0 OR MIT` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/vulkan-headers) |
+| `cli11` | `2.7.2` | `BSD-3-Clause` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/cli11) |
+| `gtest` | `1.18.0` | `BSD-3-Clause` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/gtest) |
+| `openssl` | `3.6.5#2` | `Apache-2.0` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/openssl) |
+| `tomlplusplus` | `3.5.1` | `MIT` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/tomlplusplus) |
+| `volk` | `1.4.363.0` | `MIT` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/volk) |
+| `vulkan-headers` | `1.4.363.0` | `Apache-2.0 OR MIT` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/vulkan-headers) |
 
 ## npm and Cargo: exact lockfile versions
 
@@ -431,7 +431,6 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `alloc-stdlib` | `0.3.0` | `BSD-3-Clause` | [crates.io](https://crates.io/crates/alloc-stdlib/0.3.0) |
 | Cargo | `android_system_properties` | `0.1.6` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/android_system_properties/0.1.6) |
 | Cargo | `anyhow` | `1.0.104` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/anyhow/1.0.104) |
-| Cargo | `arbitrary` | `1.4.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/arbitrary/1.4.2) |
 | Cargo | `async-broadcast` | `0.7.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/async-broadcast/0.7.2) |
 | Cargo | `async-channel` | `2.5.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/async-channel/2.5.0) |
 | Cargo | `async-executor` | `1.14.1` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/async-executor/1.14.1) |
@@ -474,16 +473,16 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `cc` | `1.5.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/cc/1.5.1) |
 | Cargo | `cesu8` | `1.1.0` | `Apache-2.0/MIT` | [crates.io](https://crates.io/crates/cesu8/1.1.0) |
 | Cargo | `cfb` | `0.14.0` | `MIT` | [crates.io](https://crates.io/crates/cfb/0.14.0) |
-| Cargo | `cfb` | `0.7.3` | `MIT` | [crates.io](https://crates.io/crates/cfb/0.7.3) |
 | Cargo | `cfg-expr` | `0.15.8` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/cfg-expr/0.15.8) |
 | Cargo | `cfg-if` | `1.0.5` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/cfg-if/1.0.5) |
 | Cargo | `cfg_aliases` | `0.2.2` | `MIT` | [crates.io](https://crates.io/crates/cfg_aliases/0.2.2) |
-| Cargo | `chacha20` | `0.10.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/chacha20/0.10.1) |
+| Cargo | `chacha20` | `0.10.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/chacha20/0.10.2) |
 | Cargo | `chrono` | `0.4.45` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/chrono/0.4.45) |
 | Cargo | `cmake` | `0.1.58` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/cmake/0.1.58) |
 | Cargo | `combine` | `4.6.8` | `MIT` | [crates.io](https://crates.io/crates/combine/4.6.8) |
 | Cargo | `concurrent-queue` | `2.5.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/concurrent-queue/2.5.0) |
-| Cargo | `cookie` | `0.18.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/cookie/0.18.2) |
+| Cargo | `constant_time_eq` | `0.6.2` | `CC0-1.0 OR MIT-0 OR Apache-2.0` | [crates.io](https://crates.io/crates/constant_time_eq/0.6.2) |
+| Cargo | `cookie` | `0.18.3` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/cookie/0.18.3) |
 | Cargo | `core-foundation` | `0.10.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/core-foundation/0.10.1) |
 | Cargo | `core-foundation` | `0.9.4` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/core-foundation/0.9.4) |
 | Cargo | `core-foundation-sys` | `0.8.7` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/core-foundation-sys/0.8.7) |
@@ -507,11 +506,9 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `defmt-macros` | `1.1.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/defmt-macros/1.1.1) |
 | Cargo | `defmt-parser` | `1.0.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/defmt-parser/1.0.0) |
 | Cargo | `deranged` | `0.5.8` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/deranged/0.5.8) |
-| Cargo | `derive_arbitrary` | `1.4.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/derive_arbitrary/1.4.2) |
 | Cargo | `derive_more` | `2.1.1` | `MIT` | [crates.io](https://crates.io/crates/derive_more/2.1.1) |
 | Cargo | `derive_more-impl` | `2.1.1` | `MIT` | [crates.io](https://crates.io/crates/derive_more-impl/2.1.1) |
 | Cargo | `digest` | `0.10.7` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/digest/0.10.7) |
-| Cargo | `dirs` | `6.0.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/dirs/6.0.0) |
 | Cargo | `dirs` | `7.0.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/dirs/7.0.0) |
 | Cargo | `dirs-sys` | `0.5.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/dirs-sys/0.5.0) |
 | Cargo | `dispatch2` | `0.3.1` | `Zlib OR Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/dispatch2/0.3.1) |
@@ -546,7 +543,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `foreign-types` | `0.5.0` | `MIT/Apache-2.0` | [crates.io](https://crates.io/crates/foreign-types/0.5.0) |
 | Cargo | `foreign-types-macros` | `0.2.4` | `MIT/Apache-2.0` | [crates.io](https://crates.io/crates/foreign-types-macros/0.2.4) |
 | Cargo | `foreign-types-shared` | `0.3.1` | `MIT/Apache-2.0` | [crates.io](https://crates.io/crates/foreign-types-shared/0.3.1) |
-| Cargo | `form_urlencoded` | `1.2.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/form_urlencoded/1.2.2) |
+| Cargo | `form_urlencoded` | `1.2.3` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/form_urlencoded/1.2.3) |
 | Cargo | `fs_extra` | `1.3.0` | `MIT` | [crates.io](https://crates.io/crates/fs_extra/1.3.0) |
 | Cargo | `futures-channel` | `0.3.34` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/futures-channel/0.3.34) |
 | Cargo | `futures-core` | `0.3.34` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/futures-core/0.3.34) |
@@ -607,7 +604,6 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `idna_adapter` | `1.2.2` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/idna_adapter/1.2.2) |
 | Cargo | `indexmap` | `1.9.3` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/indexmap/1.9.3) |
 | Cargo | `indexmap` | `2.14.2` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/indexmap/2.14.2) |
-| Cargo | `infer` | `0.19.0` | `MIT` | [crates.io](https://crates.io/crates/infer/0.19.0) |
 | Cargo | `infer` | `0.22.0` | `MIT` | [crates.io](https://crates.io/crates/infer/0.22.0) |
 | Cargo | `ipnet` | `2.12.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/ipnet/2.12.2) |
 | Cargo | `is-docker` | `0.2.0` | `MIT` | [crates.io](https://crates.io/crates/is-docker/0.2.0) |
@@ -647,7 +643,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `memchr` | `2.8.3` | `Unlicense OR MIT` | [crates.io](https://crates.io/crates/memchr/2.8.3) |
 | Cargo | `memoffset` | `0.9.1` | `MIT` | [crates.io](https://crates.io/crates/memoffset/0.9.1) |
 | Cargo | `mime` | `0.3.17` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/mime/0.3.17) |
-| Cargo | `minisign-verify` | `0.2.5` | `MIT` | [crates.io](https://crates.io/crates/minisign-verify/0.2.5) |
+| Cargo | `minisign-verify` | `0.3.0` | `MIT` | [crates.io](https://crates.io/crates/minisign-verify/0.3.0) |
 | Cargo | `miniz_oxide` | `0.8.9` | `MIT OR Zlib OR Apache-2.0` | [crates.io](https://crates.io/crates/miniz_oxide/0.8.9) |
 | Cargo | `miniz_oxide` | `0.9.1` | `MIT OR Zlib OR Apache-2.0` | [crates.io](https://crates.io/crates/miniz_oxide/0.9.1) |
 | Cargo | `mio` | `1.2.3` | `MIT` | [crates.io](https://crates.io/crates/mio/1.2.3) |
@@ -657,6 +653,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `ndk-context` | `0.1.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/ndk-context/0.1.1) |
 | Cargo | `ndk-sys` | `0.6.0+11769913` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/ndk-sys/0.6.0+11769913) |
 | Cargo | `new_debug_unreachable` | `1.0.6` | `MIT` | [crates.io](https://crates.io/crates/new_debug_unreachable/1.0.6) |
+| Cargo | `nix` | `0.32.0` | `MIT` | [crates.io](https://crates.io/crates/nix/0.32.0) |
 | Cargo | `notify-rust` | `4.19.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/notify-rust/4.19.0) |
 | Cargo | `num-conv` | `0.2.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/num-conv/0.2.2) |
 | Cargo | `num-traits` | `0.2.19` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/num-traits/0.2.19) |
@@ -718,8 +715,8 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `proc-macro2` | `1.0.107` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/proc-macro2/1.0.107) |
 | Cargo | `quick-xml` | `0.42.0` | `MIT` | [crates.io](https://crates.io/crates/quick-xml/0.42.0) |
 | Cargo | `quinn` | `0.11.11` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/quinn/0.11.11) |
-| Cargo | `quinn-proto` | `0.11.16` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/quinn-proto/0.11.16) |
-| Cargo | `quinn-udp` | `0.5.15` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/quinn-udp/0.5.15) |
+| Cargo | `quinn-proto` | `0.11.19` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/quinn-proto/0.11.19) |
+| Cargo | `quinn-udp` | `0.5.16` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/quinn-udp/0.5.16) |
 | Cargo | `quote` | `1.0.47` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/quote/1.0.47) |
 | Cargo | `r-efi` | `5.3.0` | `MIT OR Apache-2.0 OR LGPL-2.1-or-later` | [crates.io](https://crates.io/crates/r-efi/5.3.0) |
 | Cargo | `r-efi` | `6.0.0` | `MIT OR Apache-2.0 OR LGPL-2.1-or-later` | [crates.io](https://crates.io/crates/r-efi/6.0.0) |
@@ -739,13 +736,13 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `ring` | `0.17.14` | `Apache-2.0 AND ISC` | [crates.io](https://crates.io/crates/ring/0.17.14) |
 | Cargo | `rustc-hash` | `2.1.3` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/rustc-hash/2.1.3) |
 | Cargo | `rustc_version` | `0.4.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/rustc_version/0.4.1) |
-| Cargo | `rustix` | `1.1.5` | `Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/rustix/1.1.5) |
-| Cargo | `rustls` | `0.23.45` | `Apache-2.0 OR ISC OR MIT` | [crates.io](https://crates.io/crates/rustls/0.23.45) |
+| Cargo | `rustix` | `1.1.6` | `Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/rustix/1.1.6) |
+| Cargo | `rustls` | `0.23.46` | `Apache-2.0 OR ISC OR MIT` | [crates.io](https://crates.io/crates/rustls/0.23.46) |
 | Cargo | `rustls-native-certs` | `0.8.4` | `Apache-2.0 OR ISC OR MIT` | [crates.io](https://crates.io/crates/rustls-native-certs/0.8.4) |
 | Cargo | `rustls-pki-types` | `1.15.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/rustls-pki-types/1.15.1) |
 | Cargo | `rustls-platform-verifier` | `0.7.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/rustls-platform-verifier/0.7.1) |
 | Cargo | `rustls-platform-verifier-android` | `0.2.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/rustls-platform-verifier-android/0.2.0) |
-| Cargo | `rustls-webpki` | `0.103.15` | `ISC` | [crates.io](https://crates.io/crates/rustls-webpki/0.103.15) |
+| Cargo | `rustls-webpki` | `0.103.17` | `ISC` | [crates.io](https://crates.io/crates/rustls-webpki/0.103.17) |
 | Cargo | `rustversion` | `1.0.23` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/rustversion/1.0.23) |
 | Cargo | `same-file` | `1.0.6` | `Unlicense/MIT` | [crates.io](https://crates.io/crates/same-file/1.0.6) |
 | Cargo | `schannel` | `0.1.29` | `MIT` | [crates.io](https://crates.io/crates/schannel/0.1.29) |
@@ -816,7 +813,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `tauri-plugin-notification` | `2.8.1` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-plugin-notification/2.8.1) |
 | Cargo | `tauri-plugin-process` | `2.4.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-plugin-process/2.4.0) |
 | Cargo | `tauri-plugin-shell` | `2.3.6` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-plugin-shell/2.3.6) |
-| Cargo | `tauri-plugin-updater` | `2.13.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-plugin-updater/2.13.0) |
+| Cargo | `tauri-plugin-updater` | `2.14.1` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-plugin-updater/2.14.1) |
 | Cargo | `tauri-runtime` | `2.12.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-runtime/2.12.0) |
 | Cargo | `tauri-runtime-wry` | `2.12.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-runtime-wry/2.12.0) |
 | Cargo | `tauri-utils` | `2.10.4` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-utils/2.10.4) |
@@ -833,7 +830,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `time-macros` | `0.2.32` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/time-macros/0.2.32) |
 | Cargo | `tinystr` | `0.8.4` | `Unicode-3.0` | [crates.io](https://crates.io/crates/tinystr/0.8.4) |
 | Cargo | `tinyvec` | `1.13.3` | `Zlib OR Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tinyvec/1.13.3) |
-| Cargo | `tokio` | `1.53.1` | `MIT` | [crates.io](https://crates.io/crates/tokio/1.53.1) |
+| Cargo | `tokio` | `1.54.1` | `MIT` | [crates.io](https://crates.io/crates/tokio/1.54.1) |
 | Cargo | `tokio-rustls` | `0.26.5` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/tokio-rustls/0.26.5) |
 | Cargo | `tokio-util` | `0.7.19` | `MIT` | [crates.io](https://crates.io/crates/tokio-util/0.7.19) |
 | Cargo | `toml` | `0.8.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/toml/0.8.2) |
@@ -854,13 +851,14 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `tracing-core` | `0.1.36` | `MIT` | [crates.io](https://crates.io/crates/tracing-core/0.1.36) |
 | Cargo | `tray-icon` | `0.25.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/tray-icon/0.25.1) |
 | Cargo | `try-lock` | `0.2.5` | `MIT` | [crates.io](https://crates.io/crates/try-lock/0.2.5) |
+| Cargo | `typed-path` | `0.13.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/typed-path/0.13.0) |
 | Cargo | `typeid` | `1.0.3` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/typeid/1.0.3) |
 | Cargo | `typenum` | `1.20.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/typenum/1.20.1) |
 | Cargo | `uds_windows` | `1.2.1` | `MIT` | [crates.io](https://crates.io/crates/uds_windows/1.2.1) |
 | Cargo | `unicode-ident` | `1.0.26` | `(MIT OR Apache-2.0) AND Unicode-3.0` | [crates.io](https://crates.io/crates/unicode-ident/1.0.26) |
 | Cargo | `unicode-segmentation` | `1.13.3` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/unicode-segmentation/1.13.3) |
 | Cargo | `untrusted` | `0.9.0` | `ISC` | [crates.io](https://crates.io/crates/untrusted/0.9.0) |
-| Cargo | `url` | `2.5.8` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/url/2.5.8) |
+| Cargo | `url` | `2.5.9` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/url/2.5.9) |
 | Cargo | `urlpattern` | `0.6.0` | `MIT` | [crates.io](https://crates.io/crates/urlpattern/0.6.0) |
 | Cargo | `utf8_iter` | `1.0.4` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/utf8_iter/1.0.4) |
 | Cargo | `uuid` | `1.26.1` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/uuid/1.26.1) |
@@ -883,7 +881,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `web_atoms` | `0.2.6` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/web_atoms/0.2.6) |
 | Cargo | `webkit2gtk` | `2.0.2` | `MIT` | [crates.io](https://crates.io/crates/webkit2gtk/2.0.2) |
 | Cargo | `webkit2gtk-sys` | `2.0.2` | `MIT` | [crates.io](https://crates.io/crates/webkit2gtk-sys/2.0.2) |
-| Cargo | `webpki-root-certs` | `1.0.9` | `CDLA-Permissive-2.0` | [crates.io](https://crates.io/crates/webpki-root-certs/1.0.9) |
+| Cargo | `webpki-root-certs` | `1.0.12` | `CDLA-Permissive-2.0` | [crates.io](https://crates.io/crates/webpki-root-certs/1.0.12) |
 | Cargo | `webview2-com` | `0.39.1` | `MIT` | [crates.io](https://crates.io/crates/webview2-com/0.39.1) |
 | Cargo | `webview2-com-macros` | `0.8.1` | `MIT` | [crates.io](https://crates.io/crates/webview2-com-macros/0.8.1) |
 | Cargo | `webview2-com-sys` | `0.39.1` | `MIT` | [crates.io](https://crates.io/crates/webview2-com-sys/0.39.1) |
@@ -946,7 +944,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `x11-dl` | `2.21.0` | `MIT` | [crates.io](https://crates.io/crates/x11-dl/2.21.0) |
 | Cargo | `xattr` | `1.6.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/xattr/1.6.1) |
 | Cargo | `yoke` | `0.8.3` | `Unicode-3.0` | [crates.io](https://crates.io/crates/yoke/0.8.3) |
-| Cargo | `yoke-derive` | `0.8.3` | `Unicode-3.0` | [crates.io](https://crates.io/crates/yoke-derive/0.8.3) |
+| Cargo | `yoke-derive` | `0.8.4` | `Unicode-3.0` | [crates.io](https://crates.io/crates/yoke-derive/0.8.4) |
 | Cargo | `zbus` | `5.19.0` | `MIT` | [crates.io](https://crates.io/crates/zbus/5.19.0) |
 | Cargo | `zbus` | `6.3.0` | `MIT` | [crates.io](https://crates.io/crates/zbus/6.3.0) |
 | Cargo | `zbus_macros` | `5.19.0` | `MIT` | [crates.io](https://crates.io/crates/zbus_macros/5.19.0) |
@@ -957,10 +955,11 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `zerofrom` | `0.1.8` | `Unicode-3.0` | [crates.io](https://crates.io/crates/zerofrom/0.1.8) |
 | Cargo | `zerofrom-derive` | `0.1.8` | `Unicode-3.0` | [crates.io](https://crates.io/crates/zerofrom-derive/0.1.8) |
 | Cargo | `zeroize` | `1.9.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/zeroize/1.9.0) |
+| Cargo | `zeroize_derive` | `1.5.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/zeroize_derive/1.5.0) |
 | Cargo | `zerotrie` | `0.2.5` | `Unicode-3.0` | [crates.io](https://crates.io/crates/zerotrie/0.2.5) |
 | Cargo | `zerovec` | `0.11.8` | `Unicode-3.0` | [crates.io](https://crates.io/crates/zerovec/0.11.8) |
 | Cargo | `zerovec-derive` | `0.11.6` | `Unicode-3.0` | [crates.io](https://crates.io/crates/zerovec-derive/0.11.6) |
-| Cargo | `zip` | `4.6.1` | `MIT` | [crates.io](https://crates.io/crates/zip/4.6.1) |
+| Cargo | `zip` | `9.9.0` | `MIT` | [crates.io](https://crates.io/crates/zip/9.9.0) |
 | Cargo | `zlib-rs` | `0.6.8` | `Zlib` | [crates.io](https://crates.io/crates/zlib-rs/0.6.8) |
 | Cargo | `zmij` | `1.0.23` | `MIT` | [crates.io](https://crates.io/crates/zmij/1.0.23) |
 | Cargo | `zruntime` | `0.2.3` | `MIT` | [crates.io](https://crates.io/crates/zruntime/0.2.3) |

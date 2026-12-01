@@ -71,21 +71,21 @@ def main():
         "",
         "## Direct C++ vcpkg dependencies",
         "",
-        "vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below come from local `vcpkg_installed/vcpkg/status`; the manifest alone does not pin them for every future build.",
+        "vcpkg baseline: `ed403b337098c6dab8fbdf4dfdba9ec89612eb27`. The versions below are the direct ports resolved by that baseline.",
         "",
-        "| Package | Local version | Port license declaration | Source |",
+        "| Package | Baseline version | Port license declaration | Source |",
         "| --- | --- | --- | --- |",
     ]
     vcpkg = {
         "cli11": ("2.7.2", "BSD-3-Clause"),
         "gtest": ("1.18.0", "BSD-3-Clause"),
-        "openssl": ("3.6.4#1", "Apache-2.0"),
-        "tomlplusplus": ("3.4.0#1", "MIT"),
-        "volk": ("1.4.357.0", "MIT"),
-        "vulkan-headers": ("1.4.357.0", "Apache-2.0 OR MIT"),
+        "openssl": ("3.6.5#2", "Apache-2.0"),
+        "tomlplusplus": ("3.5.1", "MIT"),
+        "volk": ("1.4.363.0", "MIT"),
+        "vulkan-headers": ("1.4.363.0", "Apache-2.0 OR MIT"),
     }
     for name, (version, license_id) in vcpkg.items():
-        lines.append(f"| `{name}` | `{version}` | `{license_id}` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/{name}) |")
+        lines.append(f"| `{name}` | `{version}` | `{license_id}` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/{name}) |")
     lines += [
         "", "## npm and Cargo: exact lockfile versions", "",
         "| Ecosystem | Package | Version | Declared license | Source |",

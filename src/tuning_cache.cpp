@@ -8,6 +8,7 @@
  */
 
 #include "gramix/tuning_cache.hpp"
+#include "publish_file.hpp"
 #include "gramix/resources.hpp"
 
 #include <openssl/evp.h>
@@ -117,20 +118,14 @@ void save_tuning_profile(
         const auto file_path = cache_file();
         if (file_path.empty()) return;
         std::filesystem::create_directories(file_path.parent_path());
-        const auto temporary = file_path.string() + ".tmp";
-        std::ofstream file(temporary, std::ios::binary | std::ios::trunc);
-        if (!file) return;
+        std::ostringstream file;
         file << key_for(registry, devices, wallet, scheme) << '\n'
              << backends.size() << '\n';
         for (const auto* backend : backends) {
             const auto info = backend->info();
             file << api_name(info.api) << '|' << info.hardware_id << '\n';
         }
-        file.close();
-        if (!file) return;
-        std::error_code ignored;
-        std::filesystem::remove(file_path, ignored);
-        std::filesystem::rename(temporary, file_path);
+        publish_file(file_path, file.str(), PublishMode::replace);
     } catch (...) {
         // A read-only profile directory should only cause recalibration.
     }
