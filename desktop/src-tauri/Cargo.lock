@@ -1523,6 +1523,7 @@ dependencies = [
  "tauri-plugin-process",
  "tauri-plugin-shell",
  "tauri-plugin-updater",
+ "tempfile",
  "windows-registry",
  "windows-sys 0.61.2",
 ]

@@ -34,4 +34,4 @@ cd $target && docker compose exec -T db psql -U umami -d umami -f - < $target/cl
 CRON
 chmod 755 /etc/cron.daily/gramix-telemetry-cleanup
 docker compose ps
-echo "Готово. Откройте https://<ваш-поддомен> после настройки nginx: логин admin, пароль umami — смените сразу."
+echo "Готово. Откройте панель через SSH-туннель по инструкции: логин admin, пароль umami — смените сразу."

@@ -18,7 +18,7 @@ nginx -t && systemctl reload nginx
 apt-get install -y certbot python3-certbot-nginx
 certbot --nginx -d stats.lovlydev.ru --redirect --agree-tos --register-unsafely-without-email -n
 ```
-4. Sign in to Umami (`admin` / `umami`), change the password, add the site `gram.lovlydev.ru`, and copy its Website ID.
+4. Open an SSH tunnel with `ssh -L 3010:127.0.0.1:3010 user@server` and visit `http://127.0.0.1:3010`. Open an SSH tunnel with `ssh -L 3010:127.0.0.1:3010 user@server` and visit `http://127.0.0.1:3010`. Sign in to Umami (`admin` / `umami`), change the password, add the site `gram.lovlydev.ru`, and copy its Website ID.
 5. Set the site variables in the repository and rebuild:
 
 ```bash

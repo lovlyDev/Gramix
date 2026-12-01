@@ -80,6 +80,17 @@ fn client() -> Result<reqwest::Client> {
         .build()
         .map_err(|_| "Ошибка HTTPS".into())
 }
+async fn read_json(mut response: reqwest::Response) -> Result<Value> {
+    let mut body = Vec::new();
+    while let Some(chunk) = response.chunk().await.map_err(|_| "Ошибка чтения ответа")? {
+        if body.len() + chunk.len() > 4 * 1024 * 1024 {
+            return Err("Ответ слишком велик".into());
+        }
+        body.extend_from_slice(&chunk);
+    }
+    serde_json::from_slice(&body).map_err(|_| "Некорректный JSON".into())
+}
+
 async fn api(c: &reqwest::Client, t: &str, method: &str, data: Value) -> Result<Value> {
     let res = c
         .post(format!("https://api.telegram.org/bot{t}/{method}"))
@@ -91,9 +102,7 @@ async fn api(c: &reqwest::Client, t: &str, method: &str, data: Value) -> Result<
     if !res.status().is_success() {
         return Err(format!("Telegram · HTTP {}", res.status().as_u16()));
     }
-    let reply: Value =
-        serde_json::from_slice(&res.bytes().await.map_err(|_| "Ошибка чтения Telegram")?)
-            .map_err(|_| "Некорректный ответ Telegram")?;
+    let reply = read_json(res).await?;
     if reply["ok"] != true {
         return Err("Telegram отклонил запрос".into());
     }

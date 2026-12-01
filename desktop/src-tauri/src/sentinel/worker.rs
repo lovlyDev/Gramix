@@ -177,9 +177,7 @@ async fn scan(c: &reqwest::Client, k: &Key, t: &str, raw: &str, rules: &Value) -
             .map_err(|_| "OpenTonAPI недоступен")?
             .error_for_status()
             .map_err(|_| "Ошибка OpenTonAPI")?;
-        let page: Value =
-            serde_json::from_slice(&res.bytes().await.map_err(|_| "Обрыв загрузки событий")?)
-                .map_err(|_| "Некорректная история")?;
+        let page = super::read_json(res).await?;
         let rows = page["events"].as_array().ok_or("Нет списка событий")?;
         let mut reached = false;
         for e in rows {

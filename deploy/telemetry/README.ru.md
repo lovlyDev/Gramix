@@ -18,7 +18,7 @@ nginx -t && systemctl reload nginx
 apt-get install -y certbot python3-certbot-nginx
 certbot --nginx -d stats.lovlydev.ru --redirect --agree-tos --register-unsafely-without-email -n
 ```
-4. Войдите в Umami (`admin` / `umami`), смените пароль, добавьте сайт `gram.lovlydev.ru` и скопируйте его Website ID.
+4. Откройте туннель командой `ssh -L 3010:127.0.0.1:3010 user@server` и перейдите на `http://127.0.0.1:3010`. Войдите в Umami (`admin` / `umami`), смените пароль, добавьте сайт `gram.lovlydev.ru` и скопируйте его Website ID.
 5. В репозитории задайте переменные сайта и пересоберите его:
 
 ```bash

@@ -20,6 +20,10 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      - name: Check public collector access
+        run: |
+          sudo apt-get update && sudo apt-get install -y nginx
+          python tests/telemetry_proxy.py
       - run: python tools/check-version.py
       - name: English interface covers every Russian string
         run: python scripts/i18n_strings.py
