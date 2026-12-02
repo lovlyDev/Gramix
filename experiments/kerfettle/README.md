@@ -6,6 +6,8 @@ Default builds use the original std::max expression and require only the normal 
 
 The device JSON listing includes `api_counts` with public counts for CPU, Vulkan, CUDA and HIP. One device can contribute to multiple entries. The optional module computes those counts with a bounded loop over its borrowed input and writes four values to the caller's buffer. C++ computes the same counts with the flag disabled or on a nonzero kernel status.
 
+See the [Kerfettle embedding guide](https://bedplate-systems.github.io/kerfettle-docs/embedding/) for object builds, slice signatures and host buffer requirements.
+
 Build [Bedplate Kerfettle](https://github.com/Bedplate-Systems/kerfettle) at commit 9e418b0bd03a1be61029bd2008a3b59e47a31ef5 using cargo build --release --locked. Use Clang 20.1.8 on PATH or set KERFETTLE_CLANG. On Windows use an x64 Developer PowerShell. Add these options to the normal Gramix CMake configuration:
 
     -DGRAMIX_ENABLE_KERFETTLE=ON -DGRAMIX_KERFETTLE_COMPILER=/absolute/path/to/kerfettle
