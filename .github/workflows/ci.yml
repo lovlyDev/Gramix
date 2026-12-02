@@ -80,7 +80,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: Bedplate-Systems/kerfettle
-          ref: 101606477366b50003e5a636089b9c7d0a4d47d6
+          ref: 9e418b0bd03a1be61029bd2008a3b59e47a31ef5
           path: build/kerfettle
           persist-credentials: false
       - run: cargo build --manifest-path build/kerfettle/Cargo.toml --release --locked

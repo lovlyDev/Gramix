@@ -9,7 +9,7 @@ cmake_minimum_required(VERSION 3.24)
 project(Gramix VERSION 0.7.0 LANGUAGES CXX)
 
 include(CheckLanguage)
-option(GRAMIX_ENABLE_KERFETTLE "Use the experimental public device-label kernel" OFF)
+option(GRAMIX_ENABLE_KERFETTLE "Use the experimental public hardware-reporting kernels" OFF)
 include(experiments/kerfettle/module.cmake)
 check_language(CUDA)
 option(GRAMIX_ENABLE_CUDA "Build the optional NVIDIA CUDA backend module"
@@ -43,6 +43,7 @@ add_library(gramix_core
     src/wallet_generator.cpp
     src/cpu_backend.cpp
     src/device_manager.cpp
+    experiments/kerfettle/device_api_counts.cpp
     src/runtime.cpp
     src/config.cpp
     src/vulkan_backend.cpp
@@ -116,6 +117,8 @@ endif()
 
 include(CTest)
 if(BUILD_TESTING)
+    add_test(NAME device_api_counts_json COMMAND ${CMAKE_COMMAND}
+        "-DGRAMIX=$<TARGET_FILE:gramix>" -P "${CMAKE_CURRENT_SOURCE_DIR}/experiments/kerfettle/check-device-json.cmake")
     add_executable(gramix_display_tests experiments/kerfettle/test.cpp)
     target_link_libraries(gramix_display_tests PRIVATE gramix_core)
     if(GRAMIX_ENABLE_KERFETTLE)

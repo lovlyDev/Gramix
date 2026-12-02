@@ -1,10 +1,12 @@
-# Optional Kerfettle display kernel
+# Optional Kerfettle hardware reporting kernels
 
 The CPU device label displays at least one thread when the host reports zero. The experiment implements this normalization in Kerfettle. Inputs are public hardware counts. Runtime worker selection, key generation, cryptography and GPU execution keep their existing paths.
 
 Default builds use the original std::max expression and require only the normal Gramix toolchain. With the option enabled, a C ABI adapter calls the scalar object for counts representable in i32. It verifies the returned count and uses the reference when the result differs or the input exceeds INT32_MAX. An explicitly enabled build with a missing or incompatible compiler fails during configuration.
 
-Build [Bedplate Kerfettle](https://github.com/Bedplate-Systems/kerfettle) at commit 101606477366b50003e5a636089b9c7d0a4d47d6 using cargo build --release --locked. Use Clang 20.1.8 on PATH or set KERFETTLE_CLANG. On Windows use an x64 Developer PowerShell. Add these options to the normal Gramix CMake configuration:
+The device JSON listing includes `api_counts` with public counts for CPU, Vulkan, CUDA and HIP. One device can contribute to multiple entries. The optional module computes those counts with a bounded loop over its borrowed input and writes four values to the caller's buffer. C++ computes the same counts with the flag disabled or on a nonzero kernel status.
+
+Build [Bedplate Kerfettle](https://github.com/Bedplate-Systems/kerfettle) at commit 9e418b0bd03a1be61029bd2008a3b59e47a31ef5 using cargo build --release --locked. Use Clang 20.1.8 on PATH or set KERFETTLE_CLANG. On Windows use an x64 Developer PowerShell. Add these options to the normal Gramix CMake configuration:
 
     -DGRAMIX_ENABLE_KERFETTLE=ON -DGRAMIX_KERFETTLE_COMPILER=/absolute/path/to/kerfettle
 

@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+fn gramix_api_counts(tags: []i32, counts: []var i32) -> i32 {
+    if counts.len != 4 { return 1; }
+    for i in counts { counts[i] = 0; }
+    for i in tags {
+        let api = tags[i];
+        if api < 0 { return 1; }
+        if api >= counts.len { return 1; }
+        counts[api] = counts[api] + 1;
+    }
+    return 0;
+}
