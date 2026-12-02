@@ -87,6 +87,12 @@ int main() {
     assert(is_valid_multichain_mnemonic(generated_phrase));
     auto restored = candidate_from_mnemonic(generated_phrase);
     assert(restored.address == generated.address);
+    bool refused_overwrite = false;
+    try { save_wallet_candidate(restored, generated_dir); }
+    catch (const std::runtime_error&) { refused_overwrite = true; }
+    if (!refused_overwrite || reveal_saved_mnemonic(generated.encrypted_file.string()) != generated_phrase)
+        throw std::runtime_error("Wallet result must survive a duplicate save");
+
     assert(restored.public_key == generated.public_key);
     OPENSSL_cleanse(generated_phrase.data(), generated_phrase.size());
     OPENSSL_cleanse(restored.mnemonic.data(), restored.mnemonic.size());

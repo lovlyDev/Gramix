@@ -38,8 +38,27 @@ async function getJson(url: string, limit = MAX_BYTES, init: RequestInit = {}): 
   if (response.status === 429) throw new Error("OpenTonAPI ограничил частоту запросов");
   if (response.status === 404) throw new NotFound();
   if (!response.ok) throw new Error(`OpenTonAPI вернул HTTP ${response.status}`);
-  const text = await response.text();
-  if (text.length > limit) throw new Error("Ответ OpenTonAPI слишком велик");
+  const reader = response.body?.getReader();
+  if (!reader) throw new Error("OpenTonAPI вернул пустой ответ");
+  const decoder = new TextDecoder();
+  const parts: string[] = [];
+  let size = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      size += value.byteLength;
+      if (size > limit) {
+        await reader.cancel();
+        throw new Error("Ответ OpenTonAPI слишком велик");
+      }
+      parts.push(decoder.decode(value, { stream: true }));
+    }
+  } finally {
+    reader.releaseLock();
+  }
+  parts.push(decoder.decode());
+  const text = parts.join("");
   try { return JSON.parse(text) as Record<string, unknown>; }
   catch { throw new Error("OpenTonAPI вернул некорректный JSON"); }
 }

@@ -8,16 +8,16 @@ A registry license declaration does not replace inspection of the actual package
 
 ## Direct C++ vcpkg dependencies
 
-vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below come from local `vcpkg_installed/vcpkg/status`; the manifest alone does not pin them for every future build.
+vcpkg baseline: `ed403b337098c6dab8fbdf4dfdba9ec89612eb27`. The versions below are the direct ports resolved by that baseline.
 
-| Package | Local version | Port license declaration | Source |
+| Package | Baseline version | Port license declaration | Source |
 | --- | --- | --- | --- |
-| `cli11` | `2.7.2` | `BSD-3-Clause` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/cli11) |
-| `gtest` | `1.18.0` | `BSD-3-Clause` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/gtest) |
-| `openssl` | `3.6.4#1` | `Apache-2.0` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/openssl) |
-| `tomlplusplus` | `3.4.0#1` | `MIT` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/tomlplusplus) |
-| `volk` | `1.4.357.0` | `MIT` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/volk) |
-| `vulkan-headers` | `1.4.357.0` | `Apache-2.0 OR MIT` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ee6a47dac031930715bea2e6dfb9ad60caaa5d83/ports/vulkan-headers) |
+| `cli11` | `2.7.2` | `BSD-3-Clause` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/cli11) |
+| `gtest` | `1.18.0` | `BSD-3-Clause` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/gtest) |
+| `openssl` | `3.6.5#2` | `Apache-2.0` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/openssl) |
+| `tomlplusplus` | `3.5.1` | `MIT` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/tomlplusplus) |
+| `volk` | `1.4.363.0` | `MIT` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/volk) |
+| `vulkan-headers` | `1.4.363.0` | `Apache-2.0 OR MIT` | [vcpkg port](https://github.com/microsoft/vcpkg/tree/ed403b337098c6dab8fbdf4dfdba9ec89612eb27/ports/vulkan-headers) |
 
 ## npm and Cargo: exact lockfile versions
 
@@ -62,7 +62,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | npm | `@jridgewell/trace-mapping` | `0.3.31` | `MIT` | [npm](https://www.npmjs.com/package/%40jridgewell%2Ftrace-mapping/v/0.3.31) |
 | npm | `@monaco-editor/loader` | `1.7.0` | `MIT` | [npm](https://www.npmjs.com/package/%40monaco-editor%2Floader/v/1.7.0) |
 | npm | `@monaco-editor/react` | `4.7.0` | `MIT` | [npm](https://www.npmjs.com/package/%40monaco-editor%2Freact/v/4.7.0) |
-| npm | `@oxc-project/types` | `0.151.0` | `MIT` | [npm](https://www.npmjs.com/package/%40oxc-project%2Ftypes/v/0.151.0) |
+| npm | `@oxc-project/types` | `0.160.0` | `MIT` | [npm](https://www.npmjs.com/package/%40oxc-project%2Ftypes/v/0.160.0) |
 | npm | `@radix-ui/number` | `1.1.3` | `MIT` | [npm](https://www.npmjs.com/package/%40radix-ui%2Fnumber/v/1.1.3) |
 | npm | `@radix-ui/primitive` | `1.1.7` | `MIT` | [npm](https://www.npmjs.com/package/%40radix-ui%2Fprimitive/v/1.1.7) |
 | npm | `@radix-ui/react-arrow` | `1.1.15` | `MIT` | [npm](https://www.npmjs.com/package/%40radix-ui%2Freact-arrow/v/1.1.15) |
@@ -95,21 +95,22 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | npm | `@radix-ui/react-use-size` | `1.1.4` | `MIT` | [npm](https://www.npmjs.com/package/%40radix-ui%2Freact-use-size/v/1.1.4) |
 | npm | `@radix-ui/react-visually-hidden` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40radix-ui%2Freact-visually-hidden/v/1.2.11) |
 | npm | `@radix-ui/rect` | `1.1.3` | `MIT` | [npm](https://www.npmjs.com/package/%40radix-ui%2Frect/v/1.1.3) |
-| npm | `@rolldown/binding-android-arm-eabi` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-android-arm-eabi/v/1.2.11) |
-| npm | `@rolldown/binding-android-arm64` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-android-arm64/v/1.2.11) |
-| npm | `@rolldown/binding-darwin-arm64` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-darwin-arm64/v/1.2.11) |
-| npm | `@rolldown/binding-darwin-x64` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-darwin-x64/v/1.2.11) |
-| npm | `@rolldown/binding-freebsd-x64` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-freebsd-x64/v/1.2.11) |
-| npm | `@rolldown/binding-linux-arm-gnueabihf` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-arm-gnueabihf/v/1.2.11) |
-| npm | `@rolldown/binding-linux-arm64-gnu` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-arm64-gnu/v/1.2.11) |
-| npm | `@rolldown/binding-linux-arm64-musl` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-arm64-musl/v/1.2.11) |
-| npm | `@rolldown/binding-linux-ppc64-gnu` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-ppc64-gnu/v/1.2.11) |
-| npm | `@rolldown/binding-linux-s390x-gnu` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-s390x-gnu/v/1.2.11) |
-| npm | `@rolldown/binding-linux-x64-gnu` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-x64-gnu/v/1.2.11) |
-| npm | `@rolldown/binding-linux-x64-musl` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-x64-musl/v/1.2.11) |
-| npm | `@rolldown/binding-openharmony-arm64` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-openharmony-arm64/v/1.2.11) |
-| npm | `@rolldown/binding-win32-arm64-msvc` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-win32-arm64-msvc/v/1.2.11) |
-| npm | `@rolldown/binding-win32-x64-msvc` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-win32-x64-msvc/v/1.2.11) |
+| npm | `@rolldown/binding-android-arm-eabi` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-android-arm-eabi/v/1.3.4) |
+| npm | `@rolldown/binding-android-arm64` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-android-arm64/v/1.3.4) |
+| npm | `@rolldown/binding-darwin-arm64` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-darwin-arm64/v/1.3.4) |
+| npm | `@rolldown/binding-darwin-x64` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-darwin-x64/v/1.3.4) |
+| npm | `@rolldown/binding-freebsd-x64` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-freebsd-x64/v/1.3.4) |
+| npm | `@rolldown/binding-linux-arm-gnueabihf` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-arm-gnueabihf/v/1.3.4) |
+| npm | `@rolldown/binding-linux-arm64-gnu` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-arm64-gnu/v/1.3.4) |
+| npm | `@rolldown/binding-linux-arm64-musl` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-arm64-musl/v/1.3.4) |
+| npm | `@rolldown/binding-linux-ppc64-gnu` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-ppc64-gnu/v/1.3.4) |
+| npm | `@rolldown/binding-linux-s390x-gnu` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-s390x-gnu/v/1.3.4) |
+| npm | `@rolldown/binding-linux-x64-gnu` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-x64-gnu/v/1.3.4) |
+| npm | `@rolldown/binding-linux-x64-musl` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-linux-x64-musl/v/1.3.4) |
+| npm | `@rolldown/binding-openharmony-arm64` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-openharmony-arm64/v/1.3.4) |
+| npm | `@rolldown/binding-wasm32-wasi` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-wasm32-wasi/v/1.3.4) |
+| npm | `@rolldown/binding-win32-arm64-msvc` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-win32-arm64-msvc/v/1.3.4) |
+| npm | `@rolldown/binding-win32-x64-msvc` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fbinding-win32-x64-msvc/v/1.3.4) |
 | npm | `@rolldown/pluginutils` | `1.0.1` | `MIT` | [npm](https://www.npmjs.com/package/%40rolldown%2Fpluginutils/v/1.0.1) |
 | npm | `@tailwindcss/node` | `4.3.3` | `MIT` | [npm](https://www.npmjs.com/package/%40tailwindcss%2Fnode/v/4.3.3) |
 | npm | `@tailwindcss/oxide` | `4.3.3` | `MIT` | [npm](https://www.npmjs.com/package/%40tailwindcss%2Foxide/v/4.3.3) |
@@ -143,7 +144,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | npm | `@tauri-apps/plugin-notification` | `2.8.1` | `MIT OR Apache-2.0` | [npm](https://www.npmjs.com/package/%40tauri-apps%2Fplugin-notification/v/2.8.1) |
 | npm | `@tauri-apps/plugin-process` | `2.4.0` | `MIT OR Apache-2.0` | [npm](https://www.npmjs.com/package/%40tauri-apps%2Fplugin-process/v/2.4.0) |
 | npm | `@tauri-apps/plugin-shell` | `2.3.6` | `MIT OR Apache-2.0` | [npm](https://www.npmjs.com/package/%40tauri-apps%2Fplugin-shell/v/2.3.6) |
-| npm | `@tauri-apps/plugin-updater` | `2.13.0` | `MIT OR Apache-2.0` | [npm](https://www.npmjs.com/package/%40tauri-apps%2Fplugin-updater/v/2.13.0) |
+| npm | `@tauri-apps/plugin-updater` | `2.14.1` | `MIT OR Apache-2.0` | [npm](https://www.npmjs.com/package/%40tauri-apps%2Fplugin-updater/v/2.14.1) |
 | npm | `@ton-community/func-js` | `0.11.0` | `MIT` | [npm](https://www.npmjs.com/package/%40ton-community%2Ffunc-js/v/0.11.0) |
 | npm | `@ton-community/func-js-bin` | `0.4.6-wasmfix.debugger.1` | `MIT` | [npm](https://www.npmjs.com/package/%40ton-community%2Ffunc-js-bin/v/0.4.6-wasmfix.debugger.1) |
 | npm | `@ton/core` | `0.63.1` | `MIT` | [npm](https://www.npmjs.com/package/%40ton%2Fcore/v/0.63.1) |
@@ -190,8 +191,9 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | npm | `@typescript/typescript-win32-x64` | `7.0.2` | `Apache-2.0` | [npm](https://www.npmjs.com/package/%40typescript%2Ftypescript-win32-x64/v/7.0.2) |
 | npm | `@ungap/structured-clone` | `1.4.0` | `ISC` | [npm](https://www.npmjs.com/package/%40ungap%2Fstructured-clone/v/1.4.0) |
 | npm | `@vitejs/plugin-react` | `6.1.1` | `MIT` | [npm](https://www.npmjs.com/package/%40vitejs%2Fplugin-react/v/6.1.1) |
-| npm | `@vitest/mocker` | `5.0.2` | `MIT` | [npm](https://www.npmjs.com/package/%40vitest%2Fmocker/v/5.0.2) |
-| npm | `@vitest/spy` | `5.0.2` | `MIT` | [npm](https://www.npmjs.com/package/%40vitest%2Fspy/v/5.0.2) |
+| npm | `@vitest/mocker` | `5.1.2` | `MIT` | [npm](https://www.npmjs.com/package/%40vitest%2Fmocker/v/5.1.2) |
+| npm | `@vitest/spy` | `5.1.2` | `MIT` | [npm](https://www.npmjs.com/package/%40vitest%2Fspy/v/5.1.2) |
+| npm | `@vscode/diff` | `0.0.2-145` | `MIT` | [npm](https://www.npmjs.com/package/%40vscode%2Fdiff/v/0.0.2-145) |
 | npm | `@xterm/addon-fit` | `0.11.0` | `MIT` | [npm](https://www.npmjs.com/package/%40xterm%2Faddon-fit/v/0.11.0) |
 | npm | `@xterm/xterm` | `6.0.0` | `MIT` | [npm](https://www.npmjs.com/package/%40xterm%2Fxterm/v/6.0.0) |
 | npm | `agent-base` | `6.0.2` | `MIT` | [npm](https://www.npmjs.com/package/agent-base/v/6.0.2) |
@@ -211,7 +213,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | npm | `cac` | `6.7.14` | `MIT` | [npm](https://www.npmjs.com/package/cac/v/6.7.14) |
 | npm | `call-bind-apply-helpers` | `1.0.2` | `MIT` | [npm](https://www.npmjs.com/package/call-bind-apply-helpers/v/1.0.2) |
 | npm | `ccount` | `2.0.1` | `MIT` | [npm](https://www.npmjs.com/package/ccount/v/2.0.1) |
-| npm | `chai` | `6.2.2` | `MIT` | [npm](https://www.npmjs.com/package/chai/v/6.2.2) |
+| npm | `chai` | `6.3.0` | `MIT` | [npm](https://www.npmjs.com/package/chai/v/6.3.0) |
 | npm | `chalk` | `4.1.2` | `MIT` | [npm](https://www.npmjs.com/package/chalk/v/4.1.2) |
 | npm | `character-entities` | `2.0.2` | `MIT` | [npm](https://www.npmjs.com/package/character-entities/v/2.0.2) |
 | npm | `character-entities-html4` | `2.1.0` | `MIT` | [npm](https://www.npmjs.com/package/character-entities-html4/v/2.1.0) |
@@ -230,7 +232,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | npm | `detect-libc` | `2.1.2` | `Apache-2.0` | [npm](https://www.npmjs.com/package/detect-libc/v/2.1.2) |
 | npm | `detect-node-es` | `1.1.0` | `MIT` | [npm](https://www.npmjs.com/package/detect-node-es/v/1.1.0) |
 | npm | `devlop` | `1.1.0` | `MIT` | [npm](https://www.npmjs.com/package/devlop/v/1.1.0) |
-| npm | `dompurify` | `3.4.15` | `(MPL-2.0 OR Apache-2.0)` | [npm](https://www.npmjs.com/package/dompurify/v/3.4.15) |
+| npm | `dompurify` | `3.4.17` | `(MPL-2.0 OR Apache-2.0)` | [npm](https://www.npmjs.com/package/dompurify/v/3.4.17) |
 | npm | `dunder-proto` | `1.0.1` | `MIT` | [npm](https://www.npmjs.com/package/dunder-proto/v/1.0.1) |
 | npm | `emoji-regex` | `8.0.0` | `MIT` | [npm](https://www.npmjs.com/package/emoji-regex/v/8.0.0) |
 | npm | `enhanced-resolve` | `5.25.1` | `MIT` | [npm](https://www.npmjs.com/package/enhanced-resolve/v/5.25.1) |
@@ -246,10 +248,9 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | npm | `expect-type` | `1.4.0` | `Apache-2.0` | [npm](https://www.npmjs.com/package/expect-type/v/1.4.0) |
 | npm | `extend` | `3.0.2` | `MIT` | [npm](https://www.npmjs.com/package/extend/v/3.0.2) |
 | npm | `fast-deep-equal` | `3.1.3` | `MIT` | [npm](https://www.npmjs.com/package/fast-deep-equal/v/3.1.3) |
-| npm | `fast-uri` | `3.1.8` | `BSD-3-Clause` | [npm](https://www.npmjs.com/package/fast-uri/v/3.1.8) |
+| npm | `fast-uri` | `3.1.9` | `BSD-3-Clause` | [npm](https://www.npmjs.com/package/fast-uri/v/3.1.9) |
 | npm | `fdir` | `6.5.0` | `MIT` | [npm](https://www.npmjs.com/package/fdir/v/6.5.0) |
 | npm | `fflate` | `0.8.3` | `MIT` | [npm](https://www.npmjs.com/package/fflate/v/0.8.3) |
-| npm | `follow-redirects` | `1.16.0` | `MIT` | [npm](https://www.npmjs.com/package/follow-redirects/v/1.16.0) |
 | npm | `follow-redirects` | `1.16.3` | `MIT` | [npm](https://www.npmjs.com/package/follow-redirects/v/1.16.3) |
 | npm | `form-data` | `4.0.6` | `MIT` | [npm](https://www.npmjs.com/package/form-data/v/4.0.6) |
 | npm | `fsevents` | `2.3.3` | `MIT` | [npm](https://www.npmjs.com/package/fsevents/v/2.3.3) |
@@ -306,7 +307,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | npm | `longest-streak` | `3.1.0` | `MIT` | [npm](https://www.npmjs.com/package/longest-streak/v/3.1.0) |
 | npm | `lucide-react` | `1.48.0` | `ISC` | [npm](https://www.npmjs.com/package/lucide-react/v/1.48.0) |
 | npm | `magic-string` | `0.30.21` | `MIT` | [npm](https://www.npmjs.com/package/magic-string/v/0.30.21) |
-| npm | `magic-string` | `1.4.2` | `MIT` | [npm](https://www.npmjs.com/package/magic-string/v/1.4.2) |
+| npm | `magic-string` | `1.4.5` | `MIT` | [npm](https://www.npmjs.com/package/magic-string/v/1.4.5) |
 | npm | `markdown-table` | `3.0.4` | `MIT` | [npm](https://www.npmjs.com/package/markdown-table/v/3.0.4) |
 | npm | `marked` | `14.0.0` | `MIT` | [npm](https://www.npmjs.com/package/marked/v/14.0.0) |
 | npm | `math-intrinsics` | `1.1.0` | `MIT` | [npm](https://www.npmjs.com/package/math-intrinsics/v/1.1.0) |
@@ -356,15 +357,16 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | npm | `micromark-util-types` | `2.0.3` | `MIT` | [npm](https://www.npmjs.com/package/micromark-util-types/v/2.0.3) |
 | npm | `mime-db` | `1.52.0` | `MIT` | [npm](https://www.npmjs.com/package/mime-db/v/1.52.0) |
 | npm | `mime-types` | `2.1.35` | `MIT` | [npm](https://www.npmjs.com/package/mime-types/v/2.1.35) |
-| npm | `monaco-editor` | `0.57.0` | `MIT` | [npm](https://www.npmjs.com/package/monaco-editor/v/0.57.0) |
+| npm | `monaco-editor` | `0.58.0` | `MIT` | [npm](https://www.npmjs.com/package/monaco-editor/v/0.58.0) |
 | npm | `ms` | `2.1.3` | `MIT` | [npm](https://www.npmjs.com/package/ms/v/2.1.3) |
-| npm | `nanoid` | `3.3.19` | `MIT` | [npm](https://www.npmjs.com/package/nanoid/v/3.3.19) |
-| npm | `obug` | `2.2.1` | `MIT` | [npm](https://www.npmjs.com/package/obug/v/2.2.1) |
+| npm | `nanoid` | `3.3.20` | `MIT` | [npm](https://www.npmjs.com/package/nanoid/v/3.3.20) |
+| npm | `napi-windows-process-start-time` | `0.1.0` | `MIT` | [npm](https://www.npmjs.com/package/napi-windows-process-start-time/v/0.1.0) |
+| npm | `obug` | `3.0.0` | `MIT` | [npm](https://www.npmjs.com/package/obug/v/3.0.0) |
 | npm | `parse-entities` | `4.0.2` | `MIT` | [npm](https://www.npmjs.com/package/parse-entities/v/4.0.2) |
 | npm | `picocolors` | `1.1.1` | `ISC` | [npm](https://www.npmjs.com/package/picocolors/v/1.1.1) |
 | npm | `picomatch` | `4.0.7` | `MIT` | [npm](https://www.npmjs.com/package/picomatch/v/4.0.7) |
 | npm | `playwright-core` | `1.63.0` | `Apache-2.0` | [npm](https://www.npmjs.com/package/playwright-core/v/1.63.0) |
-| npm | `postcss` | `8.5.28` | `MIT` | [npm](https://www.npmjs.com/package/postcss/v/8.5.28) |
+| npm | `postcss` | `8.5.34` | `MIT` | [npm](https://www.npmjs.com/package/postcss/v/8.5.34) |
 | npm | `property-information` | `7.2.0` | `MIT` | [npm](https://www.npmjs.com/package/property-information/v/7.2.0) |
 | npm | `proxy-from-env` | `2.1.0` | `MIT` | [npm](https://www.npmjs.com/package/proxy-from-env/v/2.1.0) |
 | npm | `qrcode.react` | `4.2.0` | `ISC` | [npm](https://www.npmjs.com/package/qrcode.react/v/4.2.0) |
@@ -381,13 +383,13 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | npm | `remark-rehype` | `11.1.2` | `MIT` | [npm](https://www.npmjs.com/package/remark-rehype/v/11.1.2) |
 | npm | `remark-stringify` | `11.0.0` | `MIT` | [npm](https://www.npmjs.com/package/remark-stringify/v/11.0.0) |
 | npm | `require-from-string` | `2.0.2` | `MIT` | [npm](https://www.npmjs.com/package/require-from-string/v/2.0.2) |
-| npm | `rolldown` | `1.2.11` | `MIT` | [npm](https://www.npmjs.com/package/rolldown/v/1.2.11) |
+| npm | `rolldown` | `1.3.4` | `MIT` | [npm](https://www.npmjs.com/package/rolldown/v/1.3.4) |
 | npm | `scheduler` | `0.28.0` | `MIT` | [npm](https://www.npmjs.com/package/scheduler/v/0.28.0) |
 | npm | `slice-ansi` | `4.0.0` | `MIT` | [npm](https://www.npmjs.com/package/slice-ansi/v/4.0.0) |
-| npm | `source-map-js` | `1.2.1` | `BSD-3-Clause` | [npm](https://www.npmjs.com/package/source-map-js/v/1.2.1) |
+| npm | `source-map-js` | `1.3.0` | `BSD-3-Clause` | [npm](https://www.npmjs.com/package/source-map-js/v/1.3.0) |
 | npm | `space-separated-tokens` | `2.0.2` | `MIT` | [npm](https://www.npmjs.com/package/space-separated-tokens/v/2.0.2) |
 | npm | `state-local` | `1.0.7` | `MIT` | [npm](https://www.npmjs.com/package/state-local/v/1.0.7) |
-| npm | `std-env` | `4.2.0` | `MIT` | [npm](https://www.npmjs.com/package/std-env/v/4.2.0) |
+| npm | `std-env` | `4.3.0` | `MIT` | [npm](https://www.npmjs.com/package/std-env/v/4.3.0) |
 | npm | `string-width` | `4.2.3` | `MIT` | [npm](https://www.npmjs.com/package/string-width/v/4.2.3) |
 | npm | `stringify-entities` | `4.0.4` | `MIT` | [npm](https://www.npmjs.com/package/stringify-entities/v/4.0.4) |
 | npm | `strip-ansi` | `6.0.1` | `MIT` | [npm](https://www.npmjs.com/package/strip-ansi/v/6.0.1) |
@@ -397,7 +399,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | npm | `table` | `6.9.0` | `BSD-3-Clause` | [npm](https://www.npmjs.com/package/table/v/6.9.0) |
 | npm | `tailwindcss` | `4.3.3` | `MIT` | [npm](https://www.npmjs.com/package/tailwindcss/v/4.3.3) |
 | npm | `tapable` | `2.3.3` | `MIT` | [npm](https://www.npmjs.com/package/tapable/v/2.3.3) |
-| npm | `tinybench` | `6.2.0` | `MIT` | [npm](https://www.npmjs.com/package/tinybench/v/6.2.0) |
+| npm | `tinybench` | `6.2.5` | `MIT` | [npm](https://www.npmjs.com/package/tinybench/v/6.2.5) |
 | npm | `tinyexec` | `1.3.1` | `MIT` | [npm](https://www.npmjs.com/package/tinyexec/v/1.3.1) |
 | npm | `tinyglobby` | `0.2.17` | `MIT` | [npm](https://www.npmjs.com/package/tinyglobby/v/0.2.17) |
 | npm | `ton-source-map` | `0.2.2` | `MIT` | [npm](https://www.npmjs.com/package/ton-source-map/v/0.2.2) |
@@ -417,9 +419,9 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | npm | `use-sidecar` | `1.1.3` | `MIT` | [npm](https://www.npmjs.com/package/use-sidecar/v/1.1.3) |
 | npm | `vfile` | `6.0.3` | `MIT` | [npm](https://www.npmjs.com/package/vfile/v/6.0.3) |
 | npm | `vfile-message` | `4.0.3` | `MIT` | [npm](https://www.npmjs.com/package/vfile-message/v/4.0.3) |
-| npm | `vite` | `8.3.1` | `MIT` | [npm](https://www.npmjs.com/package/vite/v/8.3.1) |
-| npm | `vitest` | `5.0.2` | `MIT` | [npm](https://www.npmjs.com/package/vitest/v/5.0.2) |
-| npm | `why-is-node-running` | `3.2.2` | `MIT` | [npm](https://www.npmjs.com/package/why-is-node-running/v/3.2.2) |
+| npm | `vite` | `8.4.0` | `MIT` | [npm](https://www.npmjs.com/package/vite/v/8.4.0) |
+| npm | `vitest` | `5.1.2` | `MIT` | [npm](https://www.npmjs.com/package/vitest/v/5.1.2) |
+| npm | `why-is-node-running` | `3.2.1` | `MIT` | [npm](https://www.npmjs.com/package/why-is-node-running/v/3.2.1) |
 | npm | `zod` | `3.25.76` | `MIT` | [npm](https://www.npmjs.com/package/zod/v/3.25.76) |
 | npm | `zustand` | `5.0.15` | `MIT` | [npm](https://www.npmjs.com/package/zustand/v/5.0.15) |
 | npm | `zwitch` | `2.0.4` | `MIT` | [npm](https://www.npmjs.com/package/zwitch/v/2.0.4) |
@@ -429,7 +431,6 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `alloc-stdlib` | `0.3.0` | `BSD-3-Clause` | [crates.io](https://crates.io/crates/alloc-stdlib/0.3.0) |
 | Cargo | `android_system_properties` | `0.1.6` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/android_system_properties/0.1.6) |
 | Cargo | `anyhow` | `1.0.104` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/anyhow/1.0.104) |
-| Cargo | `arbitrary` | `1.4.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/arbitrary/1.4.2) |
 | Cargo | `async-broadcast` | `0.7.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/async-broadcast/0.7.2) |
 | Cargo | `async-channel` | `2.5.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/async-channel/2.5.0) |
 | Cargo | `async-executor` | `1.14.1` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/async-executor/1.14.1) |
@@ -472,16 +473,16 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `cc` | `1.5.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/cc/1.5.1) |
 | Cargo | `cesu8` | `1.1.0` | `Apache-2.0/MIT` | [crates.io](https://crates.io/crates/cesu8/1.1.0) |
 | Cargo | `cfb` | `0.14.0` | `MIT` | [crates.io](https://crates.io/crates/cfb/0.14.0) |
-| Cargo | `cfb` | `0.7.3` | `MIT` | [crates.io](https://crates.io/crates/cfb/0.7.3) |
 | Cargo | `cfg-expr` | `0.15.8` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/cfg-expr/0.15.8) |
 | Cargo | `cfg-if` | `1.0.5` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/cfg-if/1.0.5) |
 | Cargo | `cfg_aliases` | `0.2.2` | `MIT` | [crates.io](https://crates.io/crates/cfg_aliases/0.2.2) |
-| Cargo | `chacha20` | `0.10.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/chacha20/0.10.1) |
+| Cargo | `chacha20` | `0.10.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/chacha20/0.10.2) |
 | Cargo | `chrono` | `0.4.45` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/chrono/0.4.45) |
 | Cargo | `cmake` | `0.1.58` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/cmake/0.1.58) |
 | Cargo | `combine` | `4.6.8` | `MIT` | [crates.io](https://crates.io/crates/combine/4.6.8) |
 | Cargo | `concurrent-queue` | `2.5.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/concurrent-queue/2.5.0) |
-| Cargo | `cookie` | `0.18.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/cookie/0.18.2) |
+| Cargo | `constant_time_eq` | `0.6.2` | `CC0-1.0 OR MIT-0 OR Apache-2.0` | [crates.io](https://crates.io/crates/constant_time_eq/0.6.2) |
+| Cargo | `cookie` | `0.18.3` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/cookie/0.18.3) |
 | Cargo | `core-foundation` | `0.10.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/core-foundation/0.10.1) |
 | Cargo | `core-foundation` | `0.9.4` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/core-foundation/0.9.4) |
 | Cargo | `core-foundation-sys` | `0.8.7` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/core-foundation-sys/0.8.7) |
@@ -505,11 +506,9 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `defmt-macros` | `1.1.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/defmt-macros/1.1.1) |
 | Cargo | `defmt-parser` | `1.0.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/defmt-parser/1.0.0) |
 | Cargo | `deranged` | `0.5.8` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/deranged/0.5.8) |
-| Cargo | `derive_arbitrary` | `1.4.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/derive_arbitrary/1.4.2) |
 | Cargo | `derive_more` | `2.1.1` | `MIT` | [crates.io](https://crates.io/crates/derive_more/2.1.1) |
 | Cargo | `derive_more-impl` | `2.1.1` | `MIT` | [crates.io](https://crates.io/crates/derive_more-impl/2.1.1) |
 | Cargo | `digest` | `0.10.7` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/digest/0.10.7) |
-| Cargo | `dirs` | `6.0.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/dirs/6.0.0) |
 | Cargo | `dirs` | `7.0.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/dirs/7.0.0) |
 | Cargo | `dirs-sys` | `0.5.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/dirs-sys/0.5.0) |
 | Cargo | `dispatch2` | `0.3.1` | `Zlib OR Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/dispatch2/0.3.1) |
@@ -544,7 +543,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `foreign-types` | `0.5.0` | `MIT/Apache-2.0` | [crates.io](https://crates.io/crates/foreign-types/0.5.0) |
 | Cargo | `foreign-types-macros` | `0.2.4` | `MIT/Apache-2.0` | [crates.io](https://crates.io/crates/foreign-types-macros/0.2.4) |
 | Cargo | `foreign-types-shared` | `0.3.1` | `MIT/Apache-2.0` | [crates.io](https://crates.io/crates/foreign-types-shared/0.3.1) |
-| Cargo | `form_urlencoded` | `1.2.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/form_urlencoded/1.2.2) |
+| Cargo | `form_urlencoded` | `1.2.3` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/form_urlencoded/1.2.3) |
 | Cargo | `fs_extra` | `1.3.0` | `MIT` | [crates.io](https://crates.io/crates/fs_extra/1.3.0) |
 | Cargo | `futures-channel` | `0.3.34` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/futures-channel/0.3.34) |
 | Cargo | `futures-core` | `0.3.34` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/futures-core/0.3.34) |
@@ -605,7 +604,6 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `idna_adapter` | `1.2.2` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/idna_adapter/1.2.2) |
 | Cargo | `indexmap` | `1.9.3` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/indexmap/1.9.3) |
 | Cargo | `indexmap` | `2.14.2` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/indexmap/2.14.2) |
-| Cargo | `infer` | `0.19.0` | `MIT` | [crates.io](https://crates.io/crates/infer/0.19.0) |
 | Cargo | `infer` | `0.22.0` | `MIT` | [crates.io](https://crates.io/crates/infer/0.22.0) |
 | Cargo | `ipnet` | `2.12.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/ipnet/2.12.2) |
 | Cargo | `is-docker` | `0.2.0` | `MIT` | [crates.io](https://crates.io/crates/is-docker/0.2.0) |
@@ -645,7 +643,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `memchr` | `2.8.3` | `Unlicense OR MIT` | [crates.io](https://crates.io/crates/memchr/2.8.3) |
 | Cargo | `memoffset` | `0.9.1` | `MIT` | [crates.io](https://crates.io/crates/memoffset/0.9.1) |
 | Cargo | `mime` | `0.3.17` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/mime/0.3.17) |
-| Cargo | `minisign-verify` | `0.2.5` | `MIT` | [crates.io](https://crates.io/crates/minisign-verify/0.2.5) |
+| Cargo | `minisign-verify` | `0.3.0` | `MIT` | [crates.io](https://crates.io/crates/minisign-verify/0.3.0) |
 | Cargo | `miniz_oxide` | `0.8.9` | `MIT OR Zlib OR Apache-2.0` | [crates.io](https://crates.io/crates/miniz_oxide/0.8.9) |
 | Cargo | `miniz_oxide` | `0.9.1` | `MIT OR Zlib OR Apache-2.0` | [crates.io](https://crates.io/crates/miniz_oxide/0.9.1) |
 | Cargo | `mio` | `1.2.3` | `MIT` | [crates.io](https://crates.io/crates/mio/1.2.3) |
@@ -655,6 +653,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `ndk-context` | `0.1.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/ndk-context/0.1.1) |
 | Cargo | `ndk-sys` | `0.6.0+11769913` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/ndk-sys/0.6.0+11769913) |
 | Cargo | `new_debug_unreachable` | `1.0.6` | `MIT` | [crates.io](https://crates.io/crates/new_debug_unreachable/1.0.6) |
+| Cargo | `nix` | `0.32.0` | `MIT` | [crates.io](https://crates.io/crates/nix/0.32.0) |
 | Cargo | `notify-rust` | `4.19.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/notify-rust/4.19.0) |
 | Cargo | `num-conv` | `0.2.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/num-conv/0.2.2) |
 | Cargo | `num-traits` | `0.2.19` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/num-traits/0.2.19) |
@@ -716,8 +715,8 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `proc-macro2` | `1.0.107` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/proc-macro2/1.0.107) |
 | Cargo | `quick-xml` | `0.42.0` | `MIT` | [crates.io](https://crates.io/crates/quick-xml/0.42.0) |
 | Cargo | `quinn` | `0.11.11` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/quinn/0.11.11) |
-| Cargo | `quinn-proto` | `0.11.16` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/quinn-proto/0.11.16) |
-| Cargo | `quinn-udp` | `0.5.15` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/quinn-udp/0.5.15) |
+| Cargo | `quinn-proto` | `0.11.19` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/quinn-proto/0.11.19) |
+| Cargo | `quinn-udp` | `0.5.16` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/quinn-udp/0.5.16) |
 | Cargo | `quote` | `1.0.47` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/quote/1.0.47) |
 | Cargo | `r-efi` | `5.3.0` | `MIT OR Apache-2.0 OR LGPL-2.1-or-later` | [crates.io](https://crates.io/crates/r-efi/5.3.0) |
 | Cargo | `r-efi` | `6.0.0` | `MIT OR Apache-2.0 OR LGPL-2.1-or-later` | [crates.io](https://crates.io/crates/r-efi/6.0.0) |
@@ -737,13 +736,13 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `ring` | `0.17.14` | `Apache-2.0 AND ISC` | [crates.io](https://crates.io/crates/ring/0.17.14) |
 | Cargo | `rustc-hash` | `2.1.3` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/rustc-hash/2.1.3) |
 | Cargo | `rustc_version` | `0.4.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/rustc_version/0.4.1) |
-| Cargo | `rustix` | `1.1.5` | `Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/rustix/1.1.5) |
-| Cargo | `rustls` | `0.23.45` | `Apache-2.0 OR ISC OR MIT` | [crates.io](https://crates.io/crates/rustls/0.23.45) |
+| Cargo | `rustix` | `1.1.6` | `Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/rustix/1.1.6) |
+| Cargo | `rustls` | `0.23.46` | `Apache-2.0 OR ISC OR MIT` | [crates.io](https://crates.io/crates/rustls/0.23.46) |
 | Cargo | `rustls-native-certs` | `0.8.4` | `Apache-2.0 OR ISC OR MIT` | [crates.io](https://crates.io/crates/rustls-native-certs/0.8.4) |
 | Cargo | `rustls-pki-types` | `1.15.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/rustls-pki-types/1.15.1) |
 | Cargo | `rustls-platform-verifier` | `0.7.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/rustls-platform-verifier/0.7.1) |
 | Cargo | `rustls-platform-verifier-android` | `0.2.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/rustls-platform-verifier-android/0.2.0) |
-| Cargo | `rustls-webpki` | `0.103.15` | `ISC` | [crates.io](https://crates.io/crates/rustls-webpki/0.103.15) |
+| Cargo | `rustls-webpki` | `0.103.17` | `ISC` | [crates.io](https://crates.io/crates/rustls-webpki/0.103.17) |
 | Cargo | `rustversion` | `1.0.23` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/rustversion/1.0.23) |
 | Cargo | `same-file` | `1.0.6` | `Unlicense/MIT` | [crates.io](https://crates.io/crates/same-file/1.0.6) |
 | Cargo | `schannel` | `0.1.29` | `MIT` | [crates.io](https://crates.io/crates/schannel/0.1.29) |
@@ -814,7 +813,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `tauri-plugin-notification` | `2.8.1` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-plugin-notification/2.8.1) |
 | Cargo | `tauri-plugin-process` | `2.4.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-plugin-process/2.4.0) |
 | Cargo | `tauri-plugin-shell` | `2.3.6` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-plugin-shell/2.3.6) |
-| Cargo | `tauri-plugin-updater` | `2.13.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-plugin-updater/2.13.0) |
+| Cargo | `tauri-plugin-updater` | `2.14.1` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-plugin-updater/2.14.1) |
 | Cargo | `tauri-runtime` | `2.12.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-runtime/2.12.0) |
 | Cargo | `tauri-runtime-wry` | `2.12.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-runtime-wry/2.12.0) |
 | Cargo | `tauri-utils` | `2.10.4` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tauri-utils/2.10.4) |
@@ -831,7 +830,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `time-macros` | `0.2.32` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/time-macros/0.2.32) |
 | Cargo | `tinystr` | `0.8.4` | `Unicode-3.0` | [crates.io](https://crates.io/crates/tinystr/0.8.4) |
 | Cargo | `tinyvec` | `1.13.3` | `Zlib OR Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/tinyvec/1.13.3) |
-| Cargo | `tokio` | `1.53.1` | `MIT` | [crates.io](https://crates.io/crates/tokio/1.53.1) |
+| Cargo | `tokio` | `1.54.1` | `MIT` | [crates.io](https://crates.io/crates/tokio/1.54.1) |
 | Cargo | `tokio-rustls` | `0.26.5` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/tokio-rustls/0.26.5) |
 | Cargo | `tokio-util` | `0.7.19` | `MIT` | [crates.io](https://crates.io/crates/tokio-util/0.7.19) |
 | Cargo | `toml` | `0.8.2` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/toml/0.8.2) |
@@ -852,13 +851,14 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `tracing-core` | `0.1.36` | `MIT` | [crates.io](https://crates.io/crates/tracing-core/0.1.36) |
 | Cargo | `tray-icon` | `0.25.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/tray-icon/0.25.1) |
 | Cargo | `try-lock` | `0.2.5` | `MIT` | [crates.io](https://crates.io/crates/try-lock/0.2.5) |
+| Cargo | `typed-path` | `0.13.0` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/typed-path/0.13.0) |
 | Cargo | `typeid` | `1.0.3` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/typeid/1.0.3) |
 | Cargo | `typenum` | `1.20.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/typenum/1.20.1) |
 | Cargo | `uds_windows` | `1.2.1` | `MIT` | [crates.io](https://crates.io/crates/uds_windows/1.2.1) |
 | Cargo | `unicode-ident` | `1.0.26` | `(MIT OR Apache-2.0) AND Unicode-3.0` | [crates.io](https://crates.io/crates/unicode-ident/1.0.26) |
 | Cargo | `unicode-segmentation` | `1.13.3` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/unicode-segmentation/1.13.3) |
 | Cargo | `untrusted` | `0.9.0` | `ISC` | [crates.io](https://crates.io/crates/untrusted/0.9.0) |
-| Cargo | `url` | `2.5.8` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/url/2.5.8) |
+| Cargo | `url` | `2.5.9` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/url/2.5.9) |
 | Cargo | `urlpattern` | `0.6.0` | `MIT` | [crates.io](https://crates.io/crates/urlpattern/0.6.0) |
 | Cargo | `utf8_iter` | `1.0.4` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/utf8_iter/1.0.4) |
 | Cargo | `uuid` | `1.26.1` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/uuid/1.26.1) |
@@ -881,7 +881,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `web_atoms` | `0.2.6` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/web_atoms/0.2.6) |
 | Cargo | `webkit2gtk` | `2.0.2` | `MIT` | [crates.io](https://crates.io/crates/webkit2gtk/2.0.2) |
 | Cargo | `webkit2gtk-sys` | `2.0.2` | `MIT` | [crates.io](https://crates.io/crates/webkit2gtk-sys/2.0.2) |
-| Cargo | `webpki-root-certs` | `1.0.9` | `CDLA-Permissive-2.0` | [crates.io](https://crates.io/crates/webpki-root-certs/1.0.9) |
+| Cargo | `webpki-root-certs` | `1.0.12` | `CDLA-Permissive-2.0` | [crates.io](https://crates.io/crates/webpki-root-certs/1.0.12) |
 | Cargo | `webview2-com` | `0.39.1` | `MIT` | [crates.io](https://crates.io/crates/webview2-com/0.39.1) |
 | Cargo | `webview2-com-macros` | `0.8.1` | `MIT` | [crates.io](https://crates.io/crates/webview2-com-macros/0.8.1) |
 | Cargo | `webview2-com-sys` | `0.39.1` | `MIT` | [crates.io](https://crates.io/crates/webview2-com-sys/0.39.1) |
@@ -944,7 +944,7 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `x11-dl` | `2.21.0` | `MIT` | [crates.io](https://crates.io/crates/x11-dl/2.21.0) |
 | Cargo | `xattr` | `1.6.1` | `MIT OR Apache-2.0` | [crates.io](https://crates.io/crates/xattr/1.6.1) |
 | Cargo | `yoke` | `0.8.3` | `Unicode-3.0` | [crates.io](https://crates.io/crates/yoke/0.8.3) |
-| Cargo | `yoke-derive` | `0.8.3` | `Unicode-3.0` | [crates.io](https://crates.io/crates/yoke-derive/0.8.3) |
+| Cargo | `yoke-derive` | `0.8.4` | `Unicode-3.0` | [crates.io](https://crates.io/crates/yoke-derive/0.8.4) |
 | Cargo | `zbus` | `5.19.0` | `MIT` | [crates.io](https://crates.io/crates/zbus/5.19.0) |
 | Cargo | `zbus` | `6.3.0` | `MIT` | [crates.io](https://crates.io/crates/zbus/6.3.0) |
 | Cargo | `zbus_macros` | `5.19.0` | `MIT` | [crates.io](https://crates.io/crates/zbus_macros/5.19.0) |
@@ -955,10 +955,11 @@ vcpkg baseline: `ee6a47dac031930715bea2e6dfb9ad60caaa5d83`. The versions below c
 | Cargo | `zerofrom` | `0.1.8` | `Unicode-3.0` | [crates.io](https://crates.io/crates/zerofrom/0.1.8) |
 | Cargo | `zerofrom-derive` | `0.1.8` | `Unicode-3.0` | [crates.io](https://crates.io/crates/zerofrom-derive/0.1.8) |
 | Cargo | `zeroize` | `1.9.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/zeroize/1.9.0) |
+| Cargo | `zeroize_derive` | `1.5.0` | `Apache-2.0 OR MIT` | [crates.io](https://crates.io/crates/zeroize_derive/1.5.0) |
 | Cargo | `zerotrie` | `0.2.5` | `Unicode-3.0` | [crates.io](https://crates.io/crates/zerotrie/0.2.5) |
 | Cargo | `zerovec` | `0.11.8` | `Unicode-3.0` | [crates.io](https://crates.io/crates/zerovec/0.11.8) |
 | Cargo | `zerovec-derive` | `0.11.6` | `Unicode-3.0` | [crates.io](https://crates.io/crates/zerovec-derive/0.11.6) |
-| Cargo | `zip` | `4.6.1` | `MIT` | [crates.io](https://crates.io/crates/zip/4.6.1) |
+| Cargo | `zip` | `9.9.0` | `MIT` | [crates.io](https://crates.io/crates/zip/9.9.0) |
 | Cargo | `zlib-rs` | `0.6.8` | `Zlib` | [crates.io](https://crates.io/crates/zlib-rs/0.6.8) |
 | Cargo | `zmij` | `1.0.23` | `MIT` | [crates.io](https://crates.io/crates/zmij/1.0.23) |
 | Cargo | `zruntime` | `0.2.3` | `MIT` | [crates.io](https://crates.io/crates/zruntime/0.2.3) |

@@ -3,6 +3,11 @@
   "text.replace(/^\\[?English\\]?(?:\\([^)]*\\))? \\| \\[?Русский\\]?(?:\\([^)]*\\))?[ \\t]*\\r?\\n/m,"
  ],
  "strings": {
+  "OpenTonAPI вернул пустой ответ": "OpenTonAPI returned an empty response",
+  "Не удалось открыть файл компиляции": "Could not open the compiler output file",
+  "Некорректный JSON": "Invalid JSON",
+  "Ответ слишком велик": "Response too large",
+  "Ошибка чтения ответа": "Could not read the response",
     "<h2>Gramix Watchtower</h2><p><b>{0}</b></p><p>{1} · <code>{2}</code></p><p>{3}{4} · Mainnet · подтверждено{5}</p><tg-button-row><tg-button type=\"url\" style=\"primary\" url=\"{6}\">Открыть на графе</tg-button>{7}</tg-button-row>": "<h2>Gramix Watchtower</h2><p><b>{0}</b></p><p>{1} · <code>{2}</code></p><p>{3}{4} · Mainnet · confirmed{5}</p><tg-button-row><tg-button type=\"url\" style=\"primary\" url=\"{6}\">Open on graph</tg-button>{7}</tg-button-row>",
     "<tg-button type=\"url\" url=\"https://tonviewer.com/transaction/{0}\">Открыть транзакцию</tg-button>": "<tg-button type=\"url\" url=\"https://tonviewer.com/transaction/{0}\">Open transaction</tg-button>",
     "· от {0} GRAM": "· at least {0} GRAM",

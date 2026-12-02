@@ -29,9 +29,9 @@ export function graphSvg(graph: Network, colors: string[], focus="") {
     if(a===b) return `<circle cx="${p.x}" cy="${p.y}" r="11"/>`;
     const mid=(p.x+q.x)/2;
     const path=graph.radial ? `L${q.x} ${q.y}` : `C${mid} ${p.y} ${mid} ${q.y} ${q.x} ${q.y}`;
-    return `<path opacity="${focus && a!==focus && b!==focus?.15:1}" d="M${p.x} ${p.y} ${path}"/>`;
+    return `<path opacity="${focus && a!==focus && b!==focus ? 0.15 : 1}" d="M${p.x} ${p.y} ${path}"/>`;
   });
-  const nodes=graph.points.map((p,i)=>`<g opacity="${focus && !near.has(p.raw)?.2:1}"><circle cx="${p.x}" cy="${p.y}" r="${i?5:8}" fill="${i?ink:accent}"/><text x="${p.x+12}" y="${p.y}" dominant-baseline="middle" fill="${ink}">${(graph.labels.get(p.raw)??"").replaceAll("&","&amp;").replaceAll("<","&lt;")}</text></g>`);
+  const nodes=graph.points.map((p,i)=>`<g opacity="${focus && !near.has(p.raw) ? 0.2 : 1}"><circle cx="${p.x}" cy="${p.y}" r="${i?5:8}" fill="${i?ink:accent}"/><text x="${p.x+12}" y="${p.y}" dominant-baseline="middle" fill="${ink}">${(graph.labels.get(p.raw)??"").replaceAll("&","&amp;").replaceAll("<","&lt;")}</text></g>`);
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${b.left} ${b.top} ${b.width} ${b.height}" font-family="sans-serif" font-size="12"><rect x="${b.left}" y="${b.top}" width="100%" height="100%" fill="${bg}"/><g fill="none" stroke="${line}">${shape.join("")}</g>${nodes.join("")}</svg>`;
 }
 

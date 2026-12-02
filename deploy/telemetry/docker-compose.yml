@@ -3,7 +3,9 @@
 name: gramix-telemetry
 services:
   db:
-    image: postgres:16-alpine
+    build:
+      context: ./images
+      target: db
     restart: unless-stopped
     mem_limit: 192m
     environment:
@@ -19,7 +21,9 @@ services:
       timeout: 5s
       retries: 10
   umami:
-    image: ghcr.io/umami-software/umami:postgresql-latest
+    build:
+      context: ./images
+      target: umami
     restart: unless-stopped
     mem_limit: 320m
     depends_on:

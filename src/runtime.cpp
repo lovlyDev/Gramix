@@ -9,6 +9,7 @@
 
 #include "gramix/resources.hpp"
 #include "gramix/compute.hpp"
+#include "publish_file.hpp"
 
 #include <openssl/crypto.h>
 #include <openssl/evp.h>
@@ -209,41 +210,29 @@ std::string unprotect_mnemonic(const std::string& encoded) {
 std::filesystem::path save_match(
     const WalletCandidate& candidate, const SearchOptions& options) {
     const std::filesystem::path directory(options.output_directory);
-    std::filesystem::create_directories(directory);
-    std::filesystem::permissions(directory, std::filesystem::perms::owner_all,
-                                 std::filesystem::perm_options::replace);
+    if (std::filesystem::create_directories(directory)) {
+        std::filesystem::permissions(directory, std::filesystem::perms::owner_all,
+                                     std::filesystem::perm_options::replace);
+    }
     const auto final_path = directory / (candidate.address + ".txt");
-    const auto temp_path = directory / (candidate.address + ".tmp");
-    if (std::filesystem::exists(final_path) || std::filesystem::exists(temp_path)) {
-        throw std::runtime_error("Refusing to overwrite an existing wallet result");
-    }
-
-    {
-        std::ofstream output(temp_path, std::ios::binary | std::ios::trunc);
-        if (!output) throw std::runtime_error("Cannot open wallet result file");
-        std::filesystem::permissions(temp_path,
-            std::filesystem::perms::owner_read | std::filesystem::perms::owner_write,
-            std::filesystem::perm_options::replace);
+    std::ostringstream output;
 #ifdef _WIN32
-        output << "WARNING: This file contains a Windows-user encrypted recovery phrase.\n";
+    output << "WARNING: This file contains a Windows-user encrypted recovery phrase.\n";
 #else
-        output << "WARNING: This file contains a password-encrypted recovery phrase.\n";
+    output << "WARNING: This file contains a password-encrypted recovery phrase.\n";
 #endif
-        output << "wallet=" << (candidate.version == WalletVersion::v5r1 ? "V5R1" : "V4R2")
-               << "\nworkchain=0\nnetwork=mainnet\n";
-        output << "mnemonic_scheme=" <<
+    output << "wallet=" << (candidate.version == WalletVersion::v5r1 ? "V5R1" : "V4R2")
+           << "\nworkchain=0\nnetwork=mainnet\n";
+    output << "mnemonic_scheme=" <<
             (candidate.scheme == MnemonicScheme::multichain12 ? "BIP39-12" : "TON-24") << '\n';
-        output << "address=" << candidate.address << '\n';
-        output << "public_key=" << hex(candidate.public_key) << '\n';
+    output << "address=" << candidate.address << '\n';
+    output << "public_key=" << hex(candidate.public_key) << '\n';
 #ifdef _WIN32
-        output << "mnemonic_dpapi=" << protect_mnemonic(candidate.mnemonic) << '\n';
+    output << "mnemonic_dpapi=" << protect_mnemonic(candidate.mnemonic) << '\n';
 #else
-        output << "mnemonic_aes256gcm=" << protect_mnemonic(candidate.mnemonic) << '\n';
+    output << "mnemonic_aes256gcm=" << protect_mnemonic(candidate.mnemonic) << '\n';
 #endif
-        output.flush();
-        if (!output) throw std::runtime_error("Cannot write wallet result file");
-    }
-    std::filesystem::rename(temp_path, final_path);
+    publish_file(final_path, output.str(), PublishMode::create_only);
     return final_path;
 }
 

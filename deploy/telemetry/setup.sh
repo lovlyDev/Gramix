@@ -18,14 +18,15 @@ if [[ -n "$remove" ]]; then
   docker stop "$remove" && docker rm "$remove"
 fi
 
-mkdir -p "$target/data/postgres"
+mkdir -p "$target/data/postgres" "$target/images"
+cp "$(dirname "$0")/images/Dockerfile" "$target/images/"
 cp "$(dirname "$0")/docker-compose.yml" "$(dirname "$0")/cleanup.sql" "$target/"
 if [[ ! -f "$target/.env" ]]; then
   umask 077
   printf 'POSTGRES_PASSWORD=%s\nAPP_SECRET=%s\n' "$(openssl rand -hex 24)" "$(openssl rand -hex 32)" > "$target/.env"
 fi
 cd "$target"
-docker compose pull
+docker compose build --pull --no-cache
 docker compose up -d
 # Ежедневная очистка данных старше 12 месяцев.
 cat > /etc/cron.daily/gramix-telemetry-cleanup <<CRON
@@ -34,4 +35,4 @@ cd $target && docker compose exec -T db psql -U umami -d umami -f - < $target/cl
 CRON
 chmod 755 /etc/cron.daily/gramix-telemetry-cleanup
 docker compose ps
-echo "Готово. Откройте https://<ваш-поддомен> после настройки nginx: логин admin, пароль umami — смените сразу."
+echo "Готово. Откройте панель через SSH-туннель по инструкции: логин admin, пароль umami — смените сразу."

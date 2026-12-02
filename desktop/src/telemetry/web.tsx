@@ -58,17 +58,11 @@ function deliver(event: TrackEvent) {
     headers: { "Content-Type": "application/json" } }).catch(() => undefined);
 }
 
-// Клики: только описание элемента интерфейса (data-track, aria-label, роль), без текста и значений полей.
+// Клики: только тип элемента, без подписей, имён файлов и значений полей.
 function describe(target: Element) {
   const element = target.closest("[data-track], button, a, [role='tab'], [role='menuitem'], [role='option']");
   if (!element || element.closest("input, textarea, [contenteditable='true']")) return null;
-  const tracked = element.getAttribute("data-track");
-  if (tracked) return tracked;
-  const label = element.getAttribute("aria-label") || element.getAttribute("title");
-  const kind = element.tagName.toLowerCase();
-  if (label) return `${kind}:${label.slice(0, 80)}`;
-  const className = (element.getAttribute("class") || "").split(/\s+/).filter(Boolean)[0];
-  return className ? `${kind}.${className}` : kind;
+  return element.tagName.toLowerCase();
 }
 let clicksInstalled = false;
 function installClicks() {

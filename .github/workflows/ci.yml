@@ -8,6 +8,23 @@ on:
 permissions:
   contents: read
 jobs:
+  telemetry:
+    runs-on: ubuntu-22.04
+    defaults:
+      run:
+        working-directory: deploy/telemetry
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build patched collector and check database connectivity
+        run: |
+          export POSTGRES_PASSWORD="$(openssl rand -hex 24)" APP_SECRET="$(openssl rand -hex 32)"
+          trap 'docker compose down --volumes' EXIT
+          docker compose build
+          docker compose up -d
+          curl --retry 45 --retry-delay 3 --retry-all-errors --fail --silent --output /dev/null http://127.0.0.1:3010/login
+          docker compose exec -T db pg_isready -U umami -d umami
+          docker compose exec -T db apk info -v libcrypto3 libssl3 libxml2
+          docker compose exec -T umami apk info -v libcrypto3 libssl3 zlib
   frontend:
     runs-on: ubuntu-22.04
     steps:
@@ -20,6 +37,10 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      - name: Check public collector access
+        run: |
+          sudo apt-get update && sudo apt-get install -y nginx
+          python tests/telemetry_proxy.py
       - run: python tools/check-version.py
       - name: English interface covers every Russian string
         run: python scripts/i18n_strings.py
@@ -59,12 +80,15 @@ jobs:
         shell: pwsh
         run: |
           git clone https://github.com/microsoft/vcpkg.git "$env:RUNNER_TEMP/vcpkg"
+          git -C "$env:RUNNER_TEMP/vcpkg" checkout --detach (Get-Content vcpkg.json -Raw | ConvertFrom-Json).'builtin-baseline'
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
           & "$env:RUNNER_TEMP/vcpkg/bootstrap-vcpkg.bat" -disableMetrics
           "VCPKG_ROOT=$env:RUNNER_TEMP/vcpkg" >> $env:GITHUB_ENV
       - name: Install vcpkg on Linux
         if: runner.os == 'Linux'
         run: |
           git clone https://github.com/microsoft/vcpkg.git "$RUNNER_TEMP/vcpkg"
+          git -C "$RUNNER_TEMP/vcpkg" checkout --detach "$(jq -er '.["builtin-baseline"]' vcpkg.json)"
           "$RUNNER_TEMP/vcpkg/bootstrap-vcpkg.sh" -disableMetrics
           echo "VCPKG_ROOT=$RUNNER_TEMP/vcpkg" >> "$GITHUB_ENV"
       - name: Configure Windows
