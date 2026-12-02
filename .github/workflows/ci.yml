@@ -76,3 +76,24 @@ jobs:
         run: cmake -S . -B build/ci -G Ninja "-DCMAKE_TOOLCHAIN_FILE=$VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-linux
       - run: cmake --build build/ci --config Release --parallel 4
       - run: ctest --test-dir build/ci -C Release --output-on-failure
+      - name: Fetch pinned experimental compiler
+        uses: actions/checkout@v4
+        with:
+          repository: Bedplate-Systems/kerfettle
+          ref: 9e418b0bd03a1be61029bd2008a3b59e47a31ef5
+          path: build/kerfettle
+          persist-credentials: false
+      - run: cargo build --manifest-path build/kerfettle/Cargo.toml --release --locked
+      - name: Select opaque-pointer Clang on Ubuntu 22.04
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get install -y clang-15
+          echo "KERFETTLE_CLANG=clang-15" >> "$GITHUB_ENV"
+      - name: Enable the optional kernel in the configured application
+        shell: pwsh
+        run: |
+          $suffix = if ($IsWindows) { '.exe' } else { '' }
+          $compiler = (Resolve-Path "build/kerfettle/target/release/kerfettle$suffix").Path
+          cmake -S . -B build/ci -DGRAMIX_ENABLE_KERFETTLE=ON "-DGRAMIX_KERFETTLE_COMPILER=$compiler"
+      - run: cmake --build build/ci --config Release --parallel 4
+      - run: ctest --test-dir build/ci -C Release --output-on-failure

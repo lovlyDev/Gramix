@@ -7,6 +7,7 @@
  * See LICENSE for details.
  */
 
+#include "../experiments/kerfettle/device_api_counts.hpp"
 #include "gramix/compute.hpp"
 #include "gramix/address_inspector.hpp"
 #include "gramix/wallet_generator.hpp"
@@ -409,6 +410,18 @@ int main(int argc, char** argv) {
                 throw std::invalid_argument("--device must be a GPU hardware ID from --devices");
         }
         if (show_devices_json) {
+            std::vector<std::int32_t> api_tags;
+            for (const auto& device : devices) {
+                for (const auto api : device.available_apis) {
+                    switch (api) {
+                        case gramix::ComputeApi::cpu: api_tags.push_back(0); break;
+                        case gramix::ComputeApi::vulkan: api_tags.push_back(1); break;
+                        case gramix::ComputeApi::cuda: api_tags.push_back(2); break;
+                        case gramix::ComputeApi::hip: api_tags.push_back(3); break;
+                    }
+                }
+            }
+            const auto api_counts = gramix::count_device_apis(api_tags);
             std::cout << "{\"devices\":[";
             bool first_device = true;
             for (const auto& device : devices) {
@@ -428,7 +441,10 @@ int main(int argc, char** argv) {
                 }
                 std::cout << "]}";
             }
-            std::cout << "]}\n";
+            std::cout << "],\"api_counts\":{\"cpu\":" << api_counts[0]
+                      << ",\"vulkan\":" << api_counts[1]
+                      << ",\"cuda\":" << api_counts[2]
+                      << ",\"hip\":" << api_counts[3] << "}}\n";
             return 0;
         }
         if (show_devices) {
