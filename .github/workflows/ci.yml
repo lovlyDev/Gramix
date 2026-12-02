@@ -8,6 +8,23 @@ on:
 permissions:
   contents: read
 jobs:
+  telemetry:
+    runs-on: ubuntu-22.04
+    defaults:
+      run:
+        working-directory: deploy/telemetry
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build patched collector and check database connectivity
+        run: |
+          export POSTGRES_PASSWORD="$(openssl rand -hex 24)" APP_SECRET="$(openssl rand -hex 32)"
+          trap 'docker compose down --volumes' EXIT
+          docker compose build
+          docker compose up -d
+          curl --retry 45 --retry-delay 3 --retry-all-errors --fail --silent --output /dev/null http://127.0.0.1:3010/login
+          docker compose exec -T db pg_isready -U umami -d umami
+          docker compose exec -T db apk info -v libcrypto3 libssl3 libxml2
+          docker compose exec -T umami apk info -v libcrypto3 libssl3 zlib
   frontend:
     runs-on: ubuntu-22.04
     steps:
